@@ -9,7 +9,7 @@
 </head>
 <body>
     <!-- Navbar -->
-    <nav class="navbar">
+    <nav class="navbar" id="top">
         <a href="/" class="logo">
             <!-- Logo -->
             <img src="./images/logo.png" class="logo-image" alt="Website Logo" height="50" width="50">
@@ -60,7 +60,7 @@
             </div>
             <div class="vertical-line"></div>
             <div class="section-1-bio-paragraph">
-                <p class="paragraph">Hey there! I&rsquo;m Aasrith, a <span style="color: #73B4EA; font-weight: bold;">high school</span> <br> <span style="color: #73B4EA; font-weight: bold;">freshman</span> at the Center for Information Technology <br> @ Deep Run High School who <span style="color: #73B4EA; font-weight: bold;">loves</span> mathematics, <br> website development, and public speaking, <br> <span style="color: #73B4EA; font-weight: bold;">heavily</span> participating in a <span style="color: #73B4EA; font-weight: bold;">plethora</span> of hack- <br> athons, MUN, Debate, FBLA, TSA, HIC <br> conferences, and <span style="color: #73B4EA; font-weight: bold;">independent</span> coding projects, <br> earning awards for my <span style="color: #73B4EA; font-weight: bold;">growing</span> expertise. <br> In my free time, I deeply enjoy <span style="color: #73B4EA; font-weight: bold;">playing</span> competitive <br> volleyball, hanging out with friends, or simply <br> <span style="color: #73B4EA; font-weight: bold;">relaxing</span> at home. Feel free to reach out whenever <br> you&rsquo;d like!</p>
+                <p class="paragraph">Hey there! I&rsquo;m Aasrith, a <span style="color: #73B4EA; font-weight: bold;">freshman</span> at the Center for Information Technology @ Deep Run High School with a <span style="color: #73B4EA; font-weight: bold;">passion</span> for math, web development, and public speaking. Outside the classroom, I <span style="color: #73B4EA; font-weight: bold;">compete</span> in hackathons, MUN, Debate, FBLA, and TSA, where I&rsquo;ve <span style="color: #73B4EA; font-weight: bold;">earned awards</span> for both my technical builds and speaking skills. When I&rsquo;m away from my keyboard, you can usually find me <span style="color: #73B4EA; font-weight: bold;">playing</span> competitive volleyball or <span style="color: #73B4EA; font-weight: bold;">hanging out</span> with my friends.</p>
             </div>
             <!-- Bio Image -->
             <div class="big-blurred-circle">
@@ -136,6 +136,12 @@
                 <img src="./images/tech-stack-buttons/js.svg" alt="JavaScript Logo" class="javascript-logo-image" height="100" width="100">
                 <p class="js-logo-text">JavaScript</p>
             </div>
+            <!-- GSAP Logo -->
+            <div class="gsap-logo">
+                <img src="./images/tech-stack-buttons/gsap.svg" alt="GSAP Logo" class="gsap-logo-image" height="100" width="100">
+                <p class="gsap-logo-text">GSAP</p>
+            </div>
+            <!-- Java Logo -->
             <div class="java-logo">
                 <img src="./images/tech-stack-buttons/java.svg" alt="Java Logo" class="java-logo-image" height="100" width="100">
                 <p class="java-logo-text">Java</p>
@@ -174,7 +180,8 @@
             <div class="nexora-text">
                 <h1 class="nexora-heading">Nexora AI <span style="color: #cfcfcf;">- Smart Business Automation</span></h1>
             </div>
-            <div class="card-1-container">
+            <div class="main-card-1-container">
+                <div class="card-1-container">
                 <div class="picture-section">
                     <img src="./images/card-pictures/nexora-ai.png" alt="Nexora AI Image" class="nexora-1-image" height="220" width="320">
                 </div>
@@ -199,6 +206,7 @@
                         <p class="css-techstack-text">CSS</p>
                     </div>
                 </div>
+            </div>
             </div>
         </div>
         <!-- Card 2 -->
@@ -307,18 +315,20 @@
                 <h1 class="contact-text">Contact Me</h1>
             </div>
             <div class="parent-form-container">
-                <form action="/submit-form-endpoint" method="POST">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Name" class="form-input" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" class="form-input" required>
+                <form class="contact-form" data-mail-form="contact">
+                    <div class="grid-container">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" class="form-input" required>
+                        </div>
                     </div>
                     <div class="form-group">
                         <textarea id="message" name="message" rows="3" placeholder="Your Message" class="form-textarea" required></textarea>
                     </div>
                     <div class="send-message-button">
-                        <a href="#send-message" rel="noopener noreferrer nofollow" target="_blank" type="submit" class="send-button">Send →</a>
+                        <button type="submit" class="send-button">Send →</button>
                     </div>
                 </form>
             </div>
@@ -327,6 +337,52 @@
             <img src="./images/wave-2.svg" alt="Decorative Wave Element" class="section-4-wave-element" height="200" width="2600">
         </div>
      </section>
+    <!-- Newsletter -->
+    <section class="newsletter-section" aria-labelledby="newsletter-heading">
+        <div class="newsletter-card">
+            <div class="newsletter-content">
+                <div class="newsletter-icon">
+                    <img src="./images/mail.svg" alt="" width="30" height="30">
+                </div>
+                <h2 id="newsletter-heading">Get the latest coding tips, web development tricks, and advice from my journey in tech delivered to your inbox every week — for free.</h2>
+                <p>Join 50+ Friendly Readers</p>
+                <form class="newsletter-form" data-mail-form="newsletter">
+                    <div class="newsletter-input-wrap">
+                        <input type="email" name="email" aria-label="Your email address" placeholder="Your email address" required>
+                    </div>
+                    <div class="newsletter-submit-wrap">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#top" class="footer-name">Aasrith Jangala</a>
+                <a class="footer-coffee" href="https://cal.com/aasrith.j" target="_blank" rel="noopener noreferrer">Schedule a chat</a>
+            </div>
+            <div class="footer-navigation">
+                <h2>Navigation</h2>
+                <a href="#about">About</a>
+                <a href="#skills">Skills/Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-visits">
+                <h2>Visit</h2>
+                <a href="https://github.com/aasrithj/nexora-ai" target="_blank" rel="noopener noreferrer">Nexora AI</a>
+                <a href="https://github.com/aasrithj/counsel-plus" target="_blank" rel="noopener noreferrer">Counsel+</a>
+                <a href="https://github.com/aasrithj/ryze" target="_blank" rel="noopener noreferrer">Ryze</a>
+            </div>
+            <div class="footer-contact">
+                <h2>Contact</h2>
+                <a href="mailto:aasrithj2012@gmail.com">aasrithj2012@gmail.com</a>
+            </div>
+        </div>
+        <p class="footer-copyright">© 2026 Aasrith Jangala. All Rights Reserved.</p>
+    </footer>
     <!-- JS Link -->
     <script src="script.js"></script>
 </body>

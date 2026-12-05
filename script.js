@@ -1,0 +1,34 @@
+const portfolioEmail = "aasrithj2012@gmail.com";
+
+function createMailtoUrl(subject, body) {
+  const encodedSubject = encodeURIComponent(subject);
+  const encodedBody = encodeURIComponent(body);
+  return `mailto:${portfolioEmail}?subject=${encodedSubject}&body=${encodedBody}`;
+}
+
+function handleMailFormSubmit(event) {
+  event.preventDefault();
+
+  const form = event.currentTarget;
+  const formData = new FormData(form);
+
+  if (form.dataset.mailForm === "newsletter") {
+    const email = formData.get("email");
+    window.location.href = createMailtoUrl(
+      "Newsletter subscription request",
+      `Please add ${email} to the newsletter.`,
+    );
+    return;
+  }
+
+  const name = formData.get("name");
+  const email = formData.get("email");
+  const message = formData.get("message");
+  const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+
+  window.location.href = createMailtoUrl("Portfolio contact message", body);
+}
+
+document.querySelectorAll("form[data-mail-form]").forEach((form) => {
+  form.addEventListener("submit", handleMailFormSubmit);
+});
