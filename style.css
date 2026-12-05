@@ -42,7 +42,10 @@ figure {
   justify-content: space-between;
   align-items: center;
   position: fixed;
-  width: 98.7%;
+  top: 0;
+  left: 0;
+  width: 100rem;
+  max-width: calc(100% - 1.4rem);
   background-color: rgba(115, 180, 234, 0.7);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -1391,6 +1394,10 @@ figure {
   margin: 0;
   text-align: center;
   font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  /* ADD NAVBAR HAMBURGER MENU AT THIS VIEWPORT (MAKE SURE TO ACTUALLY IMPLEMENT IT IN HTML AND CSS FIRST) */
 }
 
 @media (max-width: 540px) {
