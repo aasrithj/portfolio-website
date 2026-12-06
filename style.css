@@ -44,7 +44,7 @@ figure {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100rem;
+  width: 100%;
   max-width: calc(100% - 1.4rem);
   background-color: rgba(115, 180, 234, 0.7);
   backdrop-filter: blur(12px);
@@ -60,7 +60,7 @@ figure {
   padding: 26px;
   justify-content: center;
   text-align: center;
-  margin-top: 6rem;
+  margin-top: 10rem;
 }
 
 .logo {
@@ -293,7 +293,7 @@ figure {
 .vertical-line {
   position: absolute;
   border: 2px solid #999999;
-  height: 23.5rem;
+  height: 21.7rem;
 }
 
 .bio-image {
@@ -318,8 +318,9 @@ figure {
 
 .contact-buttons {
   display: flex;
+  flex-direction: row;
   gap: 0.8rem;
-  transform: translate(-30rem, 3rem);
+  transform: translate(-27rem, 2rem);
 }
 
 .github-contact-logo {
