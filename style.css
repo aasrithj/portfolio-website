@@ -407,7 +407,7 @@ figure {
   flex-wrap: wrap;
   background-color: #73B4EA;
   margin-top: -2rem;
-  z-index: -5;
+  z-index: 20;
   padding: 4rem 0 12rem;
 }
 
@@ -621,13 +621,14 @@ figure {
 }
 
 .card-1-container {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   background-color: #73B4EA;
   padding: 6rem;
   margin-top: 2rem;
   margin-bottom: 20rem;
   border-radius: 2rem;
-  gap: 2rem;
+  grid-gap: -5rem;
   flex-wrap: wrap;
 }
 
@@ -1325,7 +1326,7 @@ figure {
 }
 
 .newsletter-input-wrap input {
-  width: 100%;
+  width: 40%;
   min-height: 2.5rem;
   padding: 0.6rem 0.8rem;
   border: 1px solid #d9e7f2;
