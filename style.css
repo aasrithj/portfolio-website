@@ -1426,7 +1426,7 @@ figure {
     color: #ffffff;
     background-color: transparent;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease;
   }
 
   .nav-toggle:hover,
@@ -1446,7 +1446,7 @@ figure {
     height: 2px;
     border-radius: 2px;
     background-color: currentColor;
-    transition: transform 0.25s ease, opacity 0.2s ease;
+    transition: transform 0.25s ease, opacity 0.3s ease;
   }
 
   .nav-toggle .span-1 {
@@ -1485,7 +1485,7 @@ figure {
     transform: translateY(-8px) scale(0.98);
     transform-origin: top right;
     pointer-events: none;
-    transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
   }
 
   .nav-links.is-open {
