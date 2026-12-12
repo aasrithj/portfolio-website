@@ -1164,7 +1164,7 @@ figure {
 
 @media (max-width: 652px) {
   .header-text {
-    font-size: 4rem;
+    font-size: 5rem;
   }
 
   .header-text-2 {
@@ -1557,7 +1557,7 @@ figure {
     display: block;
     height: auto;
     margin: 0;
-    font-size: clamp(2rem, 8vw, 3rem);
+    font-size: 3.5rem;
     line-height: 1.1;
   }
 
@@ -1644,17 +1644,6 @@ figure {
     gap: 1rem;
     margin: 2rem auto 7rem;
     padding: 0 1rem;
-  }
-
-  .cta-about,
-  .cta-contact {
-    padding: 0.8rem 1.2rem;
-    border-radius: 0.65rem;
-    font-size: 1rem;
-  }
-
-  .cta-contact {
-    border-width: 2px;
   }
 
   .wave-element {
