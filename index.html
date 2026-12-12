@@ -14,44 +14,51 @@
             <!-- Logo -->
             <img src="./images/logo.png" class="logo-image" alt="Website Logo" height="50" width="50">
         </a>
+        <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+            <span class="span-1"></span>
+            <span class="span-2"></span>
+            <span class="span-3"></span>
+        </button>
         <!-- Navbar Links -->
-        <ul class="nav-links">
-            <li><a href="/">Home</a></li>
+        <ul class="nav-links" id="site-navigation">
+            <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
     <!-- Hero Section -->
-    <div class="content">
-        <div class="content-text">
-            <h1 class="header-text">Hey There, I&rsquo;m</h1>
-            <h1 class="header-text-2">Aasrith Jangala</h1>
-            <p class="intro-description">I&rsquo;m a determined 14 year old website developer emphasizing the use of full-stack technologies and creative design.</p>
+    <section class="section-hero" id="home">
+        <div class="content">
+            <div class="content-text">
+                <h1 class="header-text">Hey There, I&rsquo;m</h1>
+                <h1 class="header-text-2">Aasrith Jangala</h1>
+                <p class="intro-description">I&rsquo;m a determined 14 year old website developer emphasizing the use of full-stack technologies and creative design.</p>
+            </div>
+            <div class="background-elements">
+                <div class="blurred-circle"></div>
+                <div class="blurred-circle-2"></div>
+            </div>
+            <div class="circle-elements">
+                <img src="./images/circles.svg" class="circles-image" alt="Decorative Circles" height="76" width="76">
+                <img src="./images/circles.svg" class="circles-image-2" alt="Decorative Circles" height="76" width="76">
+                <img src="./images/circles.svg" class="circles-image-3" alt="Decorative Circles" height="76" width="76">
+                <img src="./images/circles.svg" class="circles-image-4" alt="Decorative Circles" height="76" width="76">
+            </div>
         </div>
-        <div class="background-elements">
-            <div class="blurred-circle"></div>
-            <div class="blurred-circle-2"></div>
+        <!-- Hero Section Buttons & Elements -->
+        <div class="buttons-container">
+            <div class="cta-button">
+                <a href="#projects" class="cta-about" rel="noopener noreferrer nofollow" target="_self">About My Work</a>
+            </div>
+            <div class="cta-button-2">
+                <a href="#contact" class="cta-contact" rel="noopener noreferrer nofollow" target="_self">Get in Touch →</a>
+            </div>
         </div>
-        <div class="circle-elements">
-            <img src="./images/circles.svg" class="circles-image" alt="Decorative Circles" height="76" width="76">
-            <img src="./images/circles.svg" class="circles-image-2" alt="Decorative Circles" height="76" width="76">
-            <img src="./images/circles.svg" class="circles-image-3" alt="Decorative Circles" height="76" width="76">
-            <img src="./images/circles.svg" class="circles-image-4" alt="Decorative Circles" height="76" width="76">
+        <div class="wave-element">
+            <img src="./images/wave.svg" class="wave-image" alt="Decorative Wave" height="2600" width="2600">
         </div>
-    </div>
-    <!-- Hero Section Buttons & Elements -->
-    <div class="buttons-container">
-        <div class="cta-button">
-            <a href="#projects" class="cta-about" rel="noopener noreferrer nofollow" target="_self">About My Work</a>
-        </div>
-        <div class="cta-button-2">
-            <a href="#contact" class="cta-contact" rel="noopener noreferrer nofollow" target="_self">Get in Touch →</a>
-        </div>
-    </div>
-    <div class="wave-element">
-        <img src="./images/wave.svg" class="wave-image" alt="Decorative Wave" height="2600" width="2600">
-    </div>
+    </section>
     <!-- Section 1: Bio -->
     <section class="section-1-bio" id="about">
         <div class="bio-content-1">

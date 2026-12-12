@@ -13,7 +13,7 @@ body {
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 157px;
+  scroll-padding-top: 160px;
 }
 
 html, body {
@@ -72,6 +72,10 @@ figure {
   list-style: none;
   display: flex;
   gap: 20px;
+}
+
+.nav-toggle {
+  display: none;
 }
 
 .nav-links a {
@@ -1399,7 +1403,112 @@ figure {
 }
 
 @media (max-width: 600px) {
-  /* ADD NAVBAR HAMBURGER MENU AT THIS VIEWPORT (MAKE SURE TO ACTUALLY IMPLEMENT IT IN HTML AND CSS FIRST) */
+  .navbar {
+    padding: 0.5rem 1rem;
+  }
+
+  .navbar .logo-image {
+    display: block;
+    width: 30px;
+    height: 30px;
+  }
+
+  .nav-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 36px;
+    height: 36px;
+    padding: 9px;
+    border: 0;
+    border-radius: 8px;
+    color: #ffffff;
+    background-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .nav-toggle:hover,
+  .nav-toggle:focus-visible {
+    background-color: rgba(255, 255, 255, 0.18);
+    transform: scale(1.05);
+  }
+
+  .nav-toggle:focus-visible {
+    outline: 3px solid #589fda;
+    outline-offset: 2px;
+  }
+
+  .nav-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background-color: currentColor;
+    transition: transform 0.25s ease, opacity 0.2s ease;
+  }
+
+  .nav-toggle .span-1 {
+    height: 2.3px;
+  }
+
+  .nav-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 12px;
+    left: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid rgba(115, 180, 234, 0.28);
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 12px 28px rgba(25, 77, 120, 0.16);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px) scale(0.98);
+    transform-origin: top right;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+  }
+
+  .nav-links.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px 14px;
+    border-radius: 9px;
+    color: rgba(115, 180, 234, 0.7);
+    font-size: 1rem;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .nav-links a:hover,
+  .nav-links a:focus-visible {
+    color: #ffffff;
+    background-color: rgba(115, 180, 234, 0.7);
+  }
 }
 
 @media (max-width: 540px) {
@@ -1422,36 +1531,25 @@ figure {
 }
 
 @media (max-width: 600px) {
-  .navbar {
-    padding: 3px 8px;
-  }
-
-  .navbar .logo-image {
-    display: block;
-    width: 16px;
-    height: 16px;
-  }
-
-  .nav-links {
-    gap: 12px;
-  }
-
-  .nav-links a {
-    font-size: 8px;
-  }
-
   .content {
     position: relative;
     isolation: isolate;
     margin-top: 0;
-    padding: 25px 12px 4px;
+    padding: 8rem 1.25rem 1.5rem;
     overflow: hidden;
     text-align: center;
+  }
+
+  .section-1-bio {
+    transform: none;
+    margin-top: 0;
   }
 
   .content-text {
     position: relative;
     z-index: 1;
+    width: min(100%, 36rem);
+    margin: 0 auto;
   }
 
   .header-text,
@@ -1459,20 +1557,20 @@ figure {
     display: block;
     height: auto;
     margin: 0;
-    font-size: 24px;
-    line-height: 1.05;
+    font-size: clamp(2rem, 8vw, 3rem);
+    line-height: 1.1;
   }
 
   .header-text-2 {
-    margin-bottom: 7px;
+    margin-bottom: 0.5rem;
   }
 
   .intro-description {
     display: block;
-    max-width: 250px;
-    margin: 0 auto;
-    font-size: 6px;
-    line-height: 1.35;
+    max-width: 32rem;
+    margin: 1.25rem auto 0;
+    font-size: clamp(0.85rem, 3vw, 1rem);
+    line-height: 1.45;
   }
 
   .content > .background-elements {
@@ -1542,16 +1640,17 @@ figure {
   .buttons-container {
     position: relative;
     z-index: 1;
-    gap: 7px;
-    margin: 8px auto 9px;
-    padding: 0;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 2rem auto 7rem;
+    padding: 0 1rem;
   }
 
   .cta-about,
   .cta-contact {
-    padding: 5px 8px;
-    border-radius: 5px;
-    font-size: 6px;
+    padding: 0.8rem 1.2rem;
+    border-radius: 0.65rem;
+    font-size: 1rem;
   }
 
   .cta-contact {

@@ -32,3 +32,25 @@ function handleMailFormSubmit(event) {
 document.querySelectorAll("form[data-mail-form]").forEach((form) => {
   form.addEventListener("submit", handleMailFormSubmit);
 });
+
+const navToggle = document.querySelector(".nav-toggle");
+const siteNavigation = document.querySelector("#site-navigation");
+
+function setNavigationOpen(isOpen) {
+  navToggle.setAttribute("aria-expanded", String(isOpen));
+  navToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+  siteNavigation.classList.toggle("is-open", isOpen);
+}
+
+navToggle.addEventListener("click", () => {
+  const isOpen = navToggle.getAttribute("aria-expanded") === "true";
+  setNavigationOpen(!isOpen);
+});
+
+siteNavigation.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => setNavigationOpen(false));
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") setNavigationOpen(false);
+});
