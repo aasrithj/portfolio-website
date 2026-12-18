@@ -269,13 +269,13 @@ figure {
 }
 
 .section-1-bio {
+  position: relative;
   display: flex;
-  align-items: center;
+  flex-direction: row;
   justify-content: center;
-  transform: translateX(-17rem);
-  gap: 2rem;
-  flex-wrap: wrap;
-  margin-top: -70rem;
+  align-items: center;
+  gap: 17.5rem;
+  margin: -147rem auto 12rem auto;
 }
 
 .section-1-bio-paragraph {
@@ -306,7 +306,7 @@ figure {
   margin: 0;
   border-radius: 1.5rem;
   corner-shape: squircle;
-  transform: rotate(-3deg) translate(40rem, -21rem);
+  transform: rotate(-3deg);
 }
 
 .big-blurred-circle {
@@ -316,7 +316,7 @@ figure {
   width: auto;
   border-radius: 50%;
   filter: blur(65px);
-  transform: translate(31rem, -70rem);
+  transform: translate(-8rem, -47rem);
   z-index: -5;
 }
 
@@ -324,7 +324,7 @@ figure {
   display: flex;
   flex-direction: row;
   gap: 0.8rem;
-  transform: translate(-27rem, 2rem);
+  transform: translate(0, 1.3rem);
 }
 
 .github-contact-logo {
@@ -379,7 +379,7 @@ figure {
 .circles-image-5 {
   position: absolute;
   width: 100px;
-  transform: translate(-8rem, -15rem);
+  transform: translate(23rem, -35rem);
   height: auto;
   z-index: -1;
 }
@@ -1164,11 +1164,11 @@ figure {
 
 @media (max-width: 652px) {
   .header-text {
-    font-size: 5rem;
+    font-size: 4.5rem;
   }
 
   .header-text-2 {
-    font-size: 4rem;
+    font-size: 4.5rem;
   }
 }
 
@@ -1209,6 +1209,21 @@ figure {
 @media (max-width: 394px) {
   .header-text {
     margin-bottom: -0.5rem;
+  }
+}
+
+@media (max-width: 1052px) {
+  .logo-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
   }
 }
 
@@ -1400,6 +1415,13 @@ figure {
   margin: 0;
   text-align: center;
   font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .section-1-bio {
+    flex-direction: column;
+    gap: 10rem;
+  }
 }
 
 @media (max-width: 600px) {
