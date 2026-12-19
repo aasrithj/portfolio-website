@@ -57,6 +57,7 @@ figure {
 }
 
 .content {
+  position: relative;
   padding: 26px;
   justify-content: center;
   text-align: center;
@@ -110,77 +111,75 @@ figure {
 
 .blurred-circle {
   position: absolute;
-  top: 50%;
-  left: 50%;
+  top: 58%;
+  left: 11.5%;
   width: 200px;
   height: 200px;
   background-color: #73B4EA;
   border-radius: 50%;
   filter: blur(65px);
-  transform: translate(-275%, -75%);
+  transform: translate(-50%, -50%);
   z-index: -5;
 }
 
 .blurred-circle-2 {
   position: absolute;
-  top: 50%;
-  left: 50%;
+  top: 115%;
+  left: 83%;
   width: 200px;
   height: 200px;
   background-color: #73B4EA;
   border-radius: 50%;
   filter: blur(65px);
-  transform: translate(170%, 40%);
+  transform: translate(-50%, -50%);
   z-index: -5;
 }
 
 .blurred-circle-3 {
-  z-index: -5;
   position: absolute;
   width: 400px;
   height: 410px;
   background-color: #73B4EA;
   border-radius: 50%;
   filter: blur(45px);
-  transform: rotate(-3deg) translate(3rem, 47.5rem);
+  transform: translate(-50%, -50%) rotate(-3deg);
+  z-index: -5;
 }
 
 .circles-image {
   position: absolute;
-  top: 50;
-  right: 50;
-  width: 100px;
-  transform: translate(-41rem, 3.5rem);
+  top: 115%;
+  left: 10%;
+  width: 5.85rem;
   height: auto;
   z-index: -1;
 }
 
 .circles-image-2 {
   position: absolute;
-  top: 50;
-  right: 50;
-  width: 100px;
-  transform: translate(27.5rem, -10rem) rotate(15deg);
+  top: 42%;
+  right: 6%;
+  width: 5.85rem;
   height: auto;
+  transform: rotate(15deg);
   z-index: -2;
 }
 
 .circles-image-3 {
   position: absolute;
-  top: 50;
-  right: 50;
-  width: 100px;
-  transform: translate(-48rem, -17rem) rotate(15deg);
+  top: 0;
+  left: 7%;
+  width: 5.85rem;
   height: auto;
+  transform: rotate(15deg);
   z-index: -1;
 }
 
 .circles-image-4 {
   position: absolute;
-  top: 50;
-  right: 50;
-  width: 100px;
-  transform: translate(30rem, 9rem);
+  top: 126%;
+  right: 15%;
+  width: 5.85rem;
   height: auto;
   z-index: -1;
 }
@@ -195,7 +194,7 @@ figure {
   font-size: 1.2rem;
   justify-content: center;
   align-items: center;
-  color:#73B4EA;
+  color:#589ad1;
 }
 
 .buttons-container {
@@ -309,14 +308,19 @@ figure {
   transform: rotate(-3deg);
 }
 
+.image-content {
+  position: relative;
+}
+
 .big-blurred-circle {
   position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
   background-color: #73B4EA;
-  height: 420.39px;
-  width: auto;
   border-radius: 50%;
   filter: blur(65px);
-  transform: translate(-8rem, -47rem);
   z-index: -5;
 }
 
@@ -378,17 +382,20 @@ figure {
 
 .circles-image-5 {
   position: absolute;
-  width: 100px;
-  transform: translate(23rem, -35rem);
+  top: -6rem;
+  right: 3%;
+  width: 5.85rem;
   height: auto;
   z-index: -1;
 }
 
 .circles-image-6 {
   position: absolute;
-  width: 100px;
-  transform: translate(65rem, -57rem) rotate(15deg);
+  top: 113%;
+  left: 4.5%;
+  width: 5.85rem;
   height: auto;
+  transform: rotate(15deg);
   z-index: -1;
 }
 
@@ -481,74 +488,71 @@ figure {
   margin: 0 auto;
 }
 
-.circles-image-7 {
-  position: absolute;
-  width: 100px;
-  transform: translate(-55rem, 5rem);
-  height: auto;
-  z-index: 1;
-}
-
-.circles-image-8 {
-  position: absolute;
-  width: 100px;
-  transform: translate(50rem, 25rem) rotate(15deg);
-  height: auto;
-  z-index: 1;
-}
-
 .blurred-circle-5 {
-  z-index: 1;
   position: absolute;
+  bottom: 12.5rem;
+  left: 12%;
   width: 315px;
   height: 315px;
   background-color: #ffffff;
   border-radius: 50%;
   filter: blur(100px);
-  transform: translate(-130rem, -20rem);
+  transform: translate(-50%, 50%);
+  z-index: 1;
 }
 
 .blurred-circle-6 {
-  z-index: 1;
   position: absolute;
+  top: 15rem;
+  left: 84%;
   width: 315px;
   height: 315px;
   background-color: #ffffff;
   border-radius: 50%;
   filter: blur(100px);
-  transform: translate(-40rem, -3rem);
+  transform: translate(-50%, -50%);
+  z-index: 1;
 }
 
 .gear-icon {
   position: absolute;
-  top: 0;
-  right: 130rem;
-  z-index: 1;
+  top: 1.5rem;
+  right: 20%;
   padding: 0.2rem;
   background-color: #ffffff;
   border-radius: 50%;
   opacity: 0.85;
   width: 80px;
   height: auto;
+  z-index: 1;
 }
 
 .gear-icon-2 {
   position: absolute;
-  transform: translate(-23rem, -16rem) rotate(40deg);
-  z-index: 1;
+  bottom: 4rem;
+  left: 22%;
   padding: 0.2rem;
   background-color: #ffffff;
   border-radius: 50%;
   opacity: 0.85;
   width: 80px;
   height: auto;
+  transform: rotate(40deg);
+  z-index: 1;
+}
+
+.card-1-width-parent {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
 }
 
 .section-3-first-text {
   display: flex;
   justify-content: left;
   align-items: left;
-  margin: 7rem auto 0 7rem;
+  margin: 7rem 0 0 0;
   font-size: 1.3rem;
 }
 
@@ -564,9 +568,17 @@ figure {
   margin-bottom: 3rem;
 }
 
+.card-1-parent {
+  position: relative;
+  margin-bottom: 20rem;
+}
+
 .number-1-image {
   position: relative;
-  margin: -3rem auto 0 3rem;
+  display: block;
+  width: 8.25rem;
+  height: auto;
+  margin: -2.5rem 0 -2.75rem -3rem;
   z-index: 1;
 }
 
@@ -574,11 +586,13 @@ figure {
   display: block;
   text-decoration: none;
   color: #ffffff;
+  font-size: 1.125rem;
   font-weight: 650;
-  padding: 1rem;
+  padding: 0.75rem 1.1rem;
   background-color: #73B4EA;
+  border: 5px solid transparent;
   border-radius: 1rem;
-  max-width: 8rem;
+  white-space: nowrap;
   transition: all 0.3s ease;
   cursor: pointer;
 }
@@ -593,21 +607,21 @@ figure {
 }
 
 .view-button {
-  text-decoration: none;
-  color: inherit;
-  font-weight: bold;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 1rem;
+  text-decoration: none;
+  padding: 0.75rem 1.1rem;
   background-color: #ffffff;
   color: #73B4EA;
-  border-radius: 1rem;
+  font-size: 1.125rem;
   font-weight: 650;
+  border: 5px solid #73B4EA;
+  border-radius: 1rem;
+  white-space: nowrap;
   transition: all 0.3s ease;
   cursor: pointer;
-  border: 5px solid #73B4EA;
 }
 
 .view-button:hover {
@@ -620,113 +634,131 @@ figure {
   transform: scale(1);
 }
 
-.main-card-1-container {
-  display: grid;
-}
-
 .card-1-container {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+  padding: 1.9rem;
   background-color: #73B4EA;
-  padding: 6rem;
-  margin-top: 2rem;
-  margin-bottom: 20rem;
-  border-radius: 2rem;
-  grid-gap: -5rem;
-  flex-wrap: wrap;
+  border-radius: 1.25rem;
 }
 
 .card-1-text {
-  position: relative;
   display: flex;
+  align-items: center;
+  padding: 1rem;
   background-color: #ffffff;
-  max-width: 20rem;
   border-radius: 1rem;
-  padding: 1.2rem;
 }
 
 .nexora-card-text {
-  font-size: 1.5rem;
+  font-size: 1.75rem;
+  line-height: 1.35;
   color: #d4d4d4;
 }
 
 .nexora-text {
   position: relative;
-  margin: -3rem auto 0 6.7rem;
-  font-size: 1rem;
   color: #73B4EA;
   z-index: 1;
 }
 
+.nexora-heading {
+  font-size: 2rem;
+}
+
 .circles-image-9 {
   position: absolute;
-  transform: translate(-5rem) rotate(-7deg);
-  right: 50px;
-  width: 100px;
+  top: 1.25rem;
+  right: 3rem;
+  width: 5.5rem;
   height: auto;
-  z-index: -1;
+  transform: rotate(-7deg);
 }
 
 .circles-image-10 {
   position: absolute;
-  left: 100px;
-  width: 100px;
-  transform: translateY(50rem) rotate(9deg);
+  bottom: -6rem;
+  left: 0.7rem;
+  width: 5.5rem;
   height: auto;
-  z-index: -1;
+  transform: rotate(9deg);
 }
 
 .nexora-1-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
   border-radius: 1rem;
 }
 
 .picture-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   padding: 1.5rem;
   background-color: #ffffff;
-  width: 23.2rem;
   border-radius: 1rem;
 }
 
 .code-info {
   display: flex;
-  padding: 2rem;
-  border-radius: 1rem;
-  background-color: #ffffff;
-  width: 30rem;
-  text-align: center;
+  flex-direction: row;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  flex-direction: row;
-  gap: 15px;
-}
-
-.visit-button, .view-button {
-  text-decoration: none;
+  gap: 1.1rem;
+  padding: 1.75rem 1rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  text-align: center;
 }
 
 .languages {
   display: flex;
-  flex-wrap: wrap;
-  padding: 5rem;
-  border-radius: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.1rem;
   background-color: #ffffff;
+  border-radius: 1rem;
 }
 
 .html, .css {
-  padding: 1rem;
-  background-color: #94c9f5;
-  border-radius: 1.5rem;
-  margin: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 4.5rem;
+  padding: 0.4rem 0.5rem 0.3rem;
+  background-color: #dcdcdc;
+  border-radius: 0.6rem;
+}
+
+.languages .html-logo-image, .languages .css-logo-image {
+  width: 3.25rem;
+  height: auto;
 }
 
 .html-techstack-text, .css-techstack-text {
-  display: block;
-  justify-content: center;
-  align-items: center;
   text-align: center;
-  font-size: 1.2rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: #ffffff;
+}
+
+@media (max-width: 930px) {
+  .card-1-container {
+    grid-template-columns: 1fr;
+    padding: 1.25rem;
+    gap: 1.25rem;
+  }
+
+  .languages {
+    padding: 1.25rem;
+  }
 }
 
 .number-2, .counsel-plus-text {
@@ -746,9 +778,18 @@ figure {
 }
 
 .card-2-parent {
+  position: relative;
   background-color: #73B4EA;
   padding-bottom: 9rem;
   margin-bottom: 5rem;
+}
+
+.card-3-parent {
+  position: relative;
+}
+
+.card-2-parent > .circle-elements, .card-3-parent > .circle-elements {
+  height: 3.625rem;
 }
 
 .card-2-container {
@@ -791,15 +832,21 @@ figure {
 }
 
 .circles-image-11 {
-  width: 100px;
+  position: absolute;
+  top: 8rem;
+  left: 4%;
+  width: 5.5rem;
   height: auto;
-  transform: translate(4rem, 8rem) rotate(-9deg);
+  transform: rotate(-9deg);
 }
 
 .circles-image-12 {
-  width: 100px;
+  position: absolute;
+  bottom: 8rem;
+  right: 4%;
+  width: 5.5rem;
   height: auto;
-  transform: translate(135rem, 59rem) rotate(9deg);
+  transform: rotate(9deg);
 }
 
 .number-2 {
@@ -887,9 +934,12 @@ figure {
 }
 
 .circles-image-13 {
-  width: 100px;
+  position: absolute;
+  top: 9rem;
+  right: 4%;
+  width: 5.5rem;
   height: auto;
-  transform: translate(135rem, 9rem) rotate(-9deg);
+  transform: rotate(-9deg);
 }
 
 .card-3-container {
@@ -1053,13 +1103,17 @@ figure {
   margin-bottom: 1.5rem;
 }
 
+.section-4-contact {
+  position: relative;
+}
+
 .mail-element-2 {
   height: 90px;
   width: auto;
 }
 
 .mail-icon-element, .mail-icon-element-2 {
-  position: relative;
+  position: absolute;
   padding: 0.85rem;
   background-color: #73B4EA;
   border-radius: 1rem;
@@ -1067,15 +1121,23 @@ figure {
 }
 
 .mail-icon-element {
-  top: 5rem;
-  right: -40rem;
+  top: 0.25rem;
+  left: 18%;
   transform: rotate(-9deg);
 }
 
 .mail-icon-element-2 {
-  top: 30rem;
-  right: -115rem;
+  top: 27rem;
+  right: 12%;
   transform: rotate(9deg);
+  z-index: -1;
+}
+
+@media (max-width: 800px) {
+  .mail-icon-element-2 {
+    top: 0.25rem;
+    right: 18%;
+  }
 }
 
 .parent-form-container {
@@ -1224,38 +1286,6 @@ figure {
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
-  }
-}
-
-@media (max-width: 1140px) {
-  .circles-image {
-    transform: translate(-41rem, 3.5rem) scale(0.8);
-  }
-}
-
-@media (max-width: 1360px) {
-  .circles-image-2 {
-    transform: translate(25rem, -10rem) rotate(15deg);
-  }
-
-  .circles-image {
-    transform: translate(-35rem, 3.5rem);
-  }
-}
-
-@media (max-width: 1180px) {
-  .circles-image-2 {
-    transform: translate(23rem, -10rem) rotate(15deg);
-  }
-
-  .circles-image {
-    transform: translate(-30rem, 3.5rem);
-  }
-}
-
-@media (max-width: 1100px) {
-  .blurred-circle {
-    transform: translate(-30rem, -10rem);
   }
 }
 
@@ -1422,6 +1452,28 @@ figure {
     flex-direction: column;
     gap: 10rem;
   }
+
+  .circles-image-6 {
+    transform: translateY(-5.5rem);
+  }
+}
+
+@media (max-width: 470px) {
+  .bio-content-1 {
+    margin-left: 0.9rem;
+  }
+}
+
+@media (max-width: 1056px) {
+  .circles-image, .circles-image-2, .circles-image-3, .circles-image-4 {
+    display: none;
+  }
+
+  .blurred-circle, .blurred-circle-2 {
+    width: 350px;
+    height: 350px;
+    opacity: 0.8;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1430,6 +1482,9 @@ figure {
     height: auto;
   }
 
+  .header-text, .header-text-2 {
+    font-size: 3.8rem;
+  }
   .navbar {
     padding: 0.7rem 1rem;
   }
@@ -1528,6 +1583,12 @@ figure {
   .nav-links a:focus-visible {
     color: #ffffff;
     background-color: rgba(137, 196, 245, 0.7);
+  }
+}
+
+@media (max-width: 512px) {
+  .header-text {
+    margin-bottom: 0.5rem;
   }
 }
 
