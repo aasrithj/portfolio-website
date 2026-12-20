@@ -33,6 +33,16 @@ document.querySelectorAll("form[data-mail-form]").forEach((form) => {
   form.addEventListener("submit", handleMailFormSubmit);
 });
 
+const messageBox = document.querySelector(".contact-form .form-textarea");
+
+function fitMessageBox() {
+  messageBox.style.height = "auto";
+  messageBox.style.height = `${messageBox.scrollHeight}px`;
+}
+
+messageBox.addEventListener("input", fitMessageBox);
+window.addEventListener("resize", fitMessageBox);
+
 const navToggle = document.querySelector(".nav-toggle");
 const siteNavigation = document.querySelector("#site-navigation");
 

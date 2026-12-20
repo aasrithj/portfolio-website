@@ -581,7 +581,7 @@ figure {
   z-index: 1;
 }
 
-.visit-button, .visit-button-2, .download-button-3 {
+.visit-button, .visit-button-2, .download-button-3, .visit-button-4 {
   display: block;
   text-decoration: none;
   color: #ffffff;
@@ -605,7 +605,7 @@ figure {
   transform: scale(1);
 }
 
-.view-button, .view-button-2, .view-button-3 {
+.view-button, .view-button-2, .view-button-3, .view-button-4 {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -633,7 +633,7 @@ figure {
   transform: scale(1);
 }
 
-.card-1-container, .card-2-container, .card-3-container {
+.card-1-container, .card-2-container, .card-3-container, .card-4-container {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 1.5rem;
@@ -643,7 +643,7 @@ figure {
   border-radius: 1.25rem;
 }
 
-.card-1-text, .card-2-text, .card-3-text {
+.card-1-text, .card-2-text, .card-3-text, .card-4-text {
   display: flex;
   align-items: center;
   padding: 1rem;
@@ -651,19 +651,19 @@ figure {
   border-radius: 1rem;
 }
 
-.healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text {
+.healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text {
   font-size: clamp(1rem, 3cqw, 1.6rem);
   line-height: 1.35;
   color: #d4d4d4;
 }
 
-.healthsync-text, .space-lifespan-text, .calmweb-ai-text {
+.healthsync-text, .space-lifespan-text, .calmweb-ai-text, .real-ai-ze-text {
   position: relative;
   color: #73B4EA;
   z-index: 1;
 }
 
-.healthsync-heading, .space-lifespan-heading, .calmweb-ai-heading {
+.healthsync-heading, .space-lifespan-heading, .calmweb-ai-heading, .real-ai-ze-heading {
   font-size: 2rem;
 }
 
@@ -685,7 +685,7 @@ figure {
   transform: rotate(9deg);
 }
 
-.healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image {
+.healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -694,7 +694,7 @@ figure {
   border-radius: 1rem;
 }
 
-.picture-section, .picture-section-2, .picture-section-3 {
+.picture-section, .picture-section-2, .picture-section-3, .picture-section-4 {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -705,7 +705,7 @@ figure {
   border-radius: 1rem;
 }
 
-.code-info, .code-info-2, .code-info-3 {
+.code-info, .code-info-2, .code-info-3, .code-info-4 {
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
@@ -718,7 +718,7 @@ figure {
   text-align: center;
 }
 
-.languages, .languages-2, .languages-3 {
+.languages, .languages-2, .languages-3, .languages-4 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   align-items: center;
@@ -728,7 +728,8 @@ figure {
   border-radius: 1rem;
 }
 
-.html, .css, .js, .html-2, .css-2, .js-2, .java-2, .html-3, .css-3, .js-3, .python-3 {
+.html, .css, .js, .html-2, .css-2, .js-2, .java-2, .html-3, .css-3, .js-3, .python-3,
+.html-4, .css-4, .js-4, .java-4, .swift-4 {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -740,25 +741,27 @@ figure {
 
 .languages .html-logo-image, .languages .css-logo-image, .languages .js-logo-image,
 .languages-2 .html-logo-image-2, .languages-2 .css-logo-image-2, .languages-2 .js-logo-image-2, .languages-2 .java-logo-image-2,
-.languages-3 .html-logo-image-3, .languages-3 .css-logo-image-3, .languages-3 .js-logo-image-3, .languages-3 .python-logo-image-3 {
+.languages-3 .html-logo-image-3, .languages-3 .css-logo-image-3, .languages-3 .js-logo-image-3, .languages-3 .python-logo-image-3,
+.languages-4 .html-logo-image-4, .languages-4 .css-logo-image-4, .languages-4 .js-logo-image-4, .languages-4 .java-logo-image-4, .languages-4 .swift-logo-image-4 {
   width: clamp(3.1rem, 8.3cqw, 4.5rem);
   height: auto;
 }
 
-.js {
+.js, .swift-4 {
   grid-column: 1 / -1;
 }
 
 .html-techstack-text, .css-techstack-text, .js-techstack-text,
 .html-techstack-text-2, .css-techstack-text-2, .js-techstack-text-2, .java-techstack-text-2,
-.html-techstack-text-3, .css-techstack-text-3, .js-techstack-text-3, .python-techstack-text-3 {
+.html-techstack-text-3, .css-techstack-text-3, .js-techstack-text-3, .python-techstack-text-3,
+.html-techstack-text-4, .css-techstack-text-4, .js-techstack-text-4, .java-techstack-text-4, .swift-techstack-text-4 {
   text-align: center;
   font-size: clamp(0.95rem, 3.35cqw, 1.4rem);
   font-weight: 600;
   color: #ffffff;
 }
 
-.js-techstack-text {
+.js-techstack-text, .swift-techstack-text-4 {
   margin-bottom: 0.5rem;
 }
 
@@ -769,77 +772,78 @@ figure {
 }
 
 @media (max-width: 752px) {
-  .circles-image-9, .circles-image-10, .circles-image-11, .circles-image-12, .circles-image-13, .circles-image-14 {
+  .circles-image-9, .circles-image-10, .circles-image-11, .circles-image-12, .circles-image-13, .circles-image-14, .circles-image-15, .circles-image-16 {
     display: none;
   }
 }
 
 @media (max-width: 930px) {
-  .card-1-container, .card-2-container, .card-3-container {
+  .card-1-container, .card-2-container, .card-3-container, .card-4-container {
     grid-template-columns: 1fr;
     padding: 1.25rem;
     gap: 1.25rem;
   }
 
-  .languages, .languages-2, .languages-3 {
+  .languages, .languages-2, .languages-3, .languages-4 {
     padding: 1.25rem;
   }
 
-  .picture-section, .picture-section-2, .picture-section-3 {
+  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4 {
     justify-self: stretch;
     width: 100%;
     padding: 1.25rem;
   }
 
-  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image {
+  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image {
     aspect-ratio: 607 / 344;
     object-fit: cover;
   }
 }
 
-.main-card-1-container, .main-card-2-container, .main-card-3-container {
+.main-card-1-container, .main-card-2-container, .main-card-3-container, .main-card-4-container {
   container-type: inline-size;
 }
 
-.visit-button, .visit-button-2, .download-button-3 {
+.visit-button, .visit-button-2, .download-button-3, .visit-button-4 {
   text-align: center;
 }
 
 .visit-site-button, .view-github-repo-button,
 .visit-site-button-2, .view-github-repo-button-2,
-.download-extension-button-3, .view-github-repo-button-3 {
+.download-extension-button-3, .view-github-repo-button-3,
+.visit-site-button-4, .view-github-repo-button-4 {
   flex: 1 1 auto;
 }
 
 @media (min-width: 931px) {
-  .card-1-container, .card-2-container, .card-3-container {
+  .card-1-container, .card-2-container, .card-3-container, .card-4-container {
     grid-template-columns: 60.29cqw 1fr;
     gap: 2.21cqw;
     padding: 2.8cqw;
   }
 
-  .picture-section, .picture-section-2, .picture-section-3 {
+  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4 {
     justify-self: stretch;
     width: 100%;
     padding: 2.21cqw;
   }
 
-  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image {
+  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image {
     height: auto;
     aspect-ratio: 607 / 344;
     object-fit: cover;
   }
 
-  .card-1-text, .card-2-text, .card-3-text {
+  .card-1-text, .card-2-text, .card-3-text, .card-4-text {
     padding: 2.21cqw 1.47cqw;
   }
 
-  .healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text {
+  .healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text {
     font-size: 2.39cqw;
     line-height: 1.64;
   }
 
-  .code-info, .code-info-2, .code-info-3 {
+  .code-info, .code-info-2, .code-info-3, .code-info-4 {
     flex-direction: column;
     flex-wrap: nowrap;
     align-items: stretch;
@@ -849,14 +853,16 @@ figure {
 
   .visit-site-button, .view-github-repo-button,
   .visit-site-button-2, .view-github-repo-button-2,
-  .download-extension-button-3, .view-github-repo-button-3 {
+  .download-extension-button-3, .view-github-repo-button-3,
+  .visit-site-button-4, .view-github-repo-button-4 {
     display: flex;
     flex: 1 1 0;
   }
 
   .visit-button, .view-button,
   .visit-button-2, .view-button-2,
-  .download-button-3, .view-button-3 {
+  .download-button-3, .view-button-3,
+  .visit-button-4, .view-button-4 {
     display: flex;
     flex: 1;
     align-items: center;
@@ -866,61 +872,72 @@ figure {
     border-width: 0.37cqw;
   }
 
-  .languages, .languages-2, .languages-3 {
+  .languages, .languages-2, .languages-3, .languages-4 {
     gap: 1.4cqw;
     padding: 1.3cqw;
   }
 
-  .html, .css, .js, .html-2, .css-2, .js-2, .java-2, .html-3, .css-3, .js-3, .python-3 {
+  .html, .css, .js, .html-2, .css-2, .js-2, .java-2, .html-3, .css-3, .js-3, .python-3,
+  .html-4, .css-4, .js-4, .java-4, .swift-4 {
     padding: 0.47cqw 0.6cqw 0.35cqw;
   }
 
   .languages .html-logo-image, .languages .css-logo-image, .languages .js-logo-image,
   .languages-2 .html-logo-image-2, .languages-2 .css-logo-image-2, .languages-2 .js-logo-image-2, .languages-2 .java-logo-image-2,
-  .languages-3 .html-logo-image-3, .languages-3 .css-logo-image-3, .languages-3 .js-logo-image-3, .languages-3 .python-logo-image-3 {
+  .languages-3 .html-logo-image-3, .languages-3 .css-logo-image-3, .languages-3 .js-logo-image-3, .languages-3 .python-logo-image-3,
+  .languages-4 .html-logo-image-4, .languages-4 .css-logo-image-4, .languages-4 .js-logo-image-4, .languages-4 .java-logo-image-4, .languages-4 .swift-logo-image-4 {
     width: 5.3cqw;
   }
 
   .html-techstack-text, .css-techstack-text, .js-techstack-text,
   .html-techstack-text-2, .css-techstack-text-2, .js-techstack-text-2, .java-techstack-text-2,
-  .html-techstack-text-3, .css-techstack-text-3, .js-techstack-text-3, .python-techstack-text-3 {
+  .html-techstack-text-3, .css-techstack-text-3, .js-techstack-text-3, .python-techstack-text-3,
+  .html-techstack-text-4, .css-techstack-text-4, .js-techstack-text-4, .java-techstack-text-4, .swift-techstack-text-4 {
     font-size: 1.65cqw;
   }
 
-  .card-2-container {
+  .card-2-container, .card-4-container {
     grid-template-columns: 1fr 60.29cqw;
   }
 
-  .card-2-text {
+  .card-2-text, .card-4-text {
     grid-column: 1;
     grid-row: 1;
   }
 
-  .picture-section-2 {
+  .picture-section-2, .picture-section-4 {
     grid-column: 2;
     grid-row: 1;
   }
 
-  .languages-2 {
+  .languages-2, .languages-4 {
     grid-column: 1;
     grid-row: 2;
   }
 
-  .code-info-2 {
+  .code-info-2, .code-info-4 {
     grid-column: 2;
     grid-row: 2;
   }
 
 }
 
-.card-2-width-parent {
+.card-2-width-parent, .card-4-width-parent {
   width: 100%;
   margin-bottom: 5rem;
   padding-top: 4rem;
   background-color: #73B4EA;
 }
 
-.card-2-parent {
+.card-3-width-parent {
+  display: flow-root;
+}
+
+.card-4-width-parent {
+  margin-top: 3rem;
+}
+
+.card-2-parent, .card-4-parent {
   position: relative;
   max-width: 71.00rem;
   margin: 0 auto;
@@ -931,16 +948,16 @@ figure {
   position: relative;
 }
 
-.card-2-parent > .circle-elements, .card-3-parent > .circle-elements {
+.card-2-parent > .circle-elements, .card-3-parent > .circle-elements, .card-4-parent > .circle-elements {
   height: 3.625rem;
 }
 
-.number-2, .space-lifespan-text {
+.number-2, .space-lifespan-text, .number-4, .real-ai-ze-text {
   display: flex;
   justify-content: flex-end;
 }
 
-.number-2-image {
+.number-2-image, .number-4-image {
   position: relative;
   display: block;
   height: auto;
@@ -948,54 +965,65 @@ figure {
   z-index: 1;
 }
 
-.space-lifespan-text {
+.space-lifespan-text, .real-ai-ze-text {
   color: #ffffff;
   text-align: right;
 }
 
-.card-2-container {
+.card-2-container, .card-4-container {
   background-color: #ffffff;
 }
 
-.card-2-text, .picture-section-2, .code-info-2, .languages-2 {
+.card-2-text, .picture-section-2, .code-info-2, .languages-2,
+.card-4-text, .picture-section-4, .code-info-4, .languages-4 {
   background-color: #73B4EA;
 }
 
-.space-lifespan-card-text {
+.space-lifespan-card-text, .real-ai-ze-card-text {
   color: #e6e6e6;
 }
 
-.visit-button-2 {
+.visit-button-2, .visit-button-4 {
   color: #73B4EA;
   background-color: #ffffff;
 }
 
-.visit-button-2:hover {
+.visit-button-2:hover, .visit-button-4:hover {
   transform: scale(1.02);
   background-color: #e9e9e9;
 }
 
-.visit-button-2:active {
+.visit-button-2:active, .visit-button-4:active {
   transform: scale(1);
 }
 
-.view-button-2 {
+.view-button-2, .view-button-4 {
   color: #ffffff;
   background-color: #73B4EA;
   border-color: #ffffff;
 }
 
-.view-button-2:hover {
+.view-button-2:hover, .view-button-4:hover {
   transform: scale(1.02);
   background-color: #ffffff;
   color: #73B4EA;
 }
 
-.view-button-2:active {
+.view-button-2:active, .view-button-4:active {
   transform: scale(1);
 }
 
-.circles-image-11 {
+.visit-button-4, .view-button-4 {
+  font-size: clamp(1.15rem, 2.7cqw, 1.4rem);
+}
+
+@media (min-width: 931px) {
+  .visit-button-4, .view-button-4 {
+    font-size: 1.9cqw;
+  }
+}
+
+.circles-image-11, .circles-image-15 {
   position: absolute;
   top: 2.5rem;
   left: max(-5%, calc((100% - 100vw) / 2 + 3rem));
@@ -1004,7 +1032,7 @@ figure {
   transform: rotate(-9deg);
 }
 
-.circles-image-12 {
+.circles-image-12, .circles-image-16 {
   position: absolute;
   bottom: 4.5rem;
   right: 4%;
@@ -1061,15 +1089,17 @@ figure {
   margin-bottom: 1.5rem;
 }
 
-/* flow-root keeps Card 3's bottom margin inside this section, so it no longer
-   collapses into .section-4-contact's margin-top below it */
 .section-3-work {
   display: flow-root;
 }
 
 .section-4-contact {
   position: relative;
-  margin-top: 5rem;
+  margin-top: -3rem;
+}
+
+.section-4-top-text, .section-4-form-container {
+  margin-bottom: 3rem;
 }
 
 .mail-element-2 {
@@ -1086,17 +1116,17 @@ figure {
 }
 
 .mail-icon-element {
-  top: 0.25rem;
-  left: max(18%, calc(50% - 460.8px));
+  top: 6rem;
+  left: max(7%, calc(50% - 460.8px));
   transform: rotate(-9deg);
 }
 
-/* Anchored to the form: beside it on wide screens, under its bottom-right corner when narrow */
 .mail-icon-element-2 {
-  top: 5rem;
-  left: calc(100% + 6.5rem);
+  top: 20rem;
+  left: min(calc(100% + 4.5rem), calc(50% + 50vw - 75px - 3rem));
   transform: rotate(9deg);
   z-index: -1;
+  margin-bottom: 1rem;
 }
 
 .parent-form-container {
@@ -1165,11 +1195,6 @@ figure {
   background-color: #ffffff;
 }
 
-.form-input:focus, .form-textarea:focus {
-  outline: 3px solid #589fda;
-  transition: all 0.5s ease;
-}
-
 .form-textarea {
   outline: none;
   border: none;
@@ -1181,6 +1206,12 @@ figure {
   grid-template-columns: 1fr 1fr;
   gap: 0.5rem;
   margin-bottom: 0.5rem;
+}
+
+@media (max-width: 436px) {
+  .contact-heading {
+    font-size: 3.2rem;
+  }
 }
 
 @media (max-width: 652px) {
@@ -1261,6 +1292,13 @@ figure {
     gap: 0.8rem;
   }
 }
+
+@media (max-width: 836px) {
+  .mail-icon-element, .mail-icon-element-2 {
+    display: none;
+  }
+}
+
 .wave-element-2 {
   width: 100%;
   overflow: hidden;
@@ -1411,18 +1449,12 @@ figure {
 .section-4-form-container {
   position: relative;
   width: clamp(280px, 85vw, 620px);
-  margin: 2.5rem auto;
+  margin: 2.5rem auto 10rem;
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 836px) {
   .section-4-form-container {
     margin-bottom: 9rem;
-  }
-
-  .mail-icon-element-2 {
-    top: calc(100% + 1.5rem);
-    left: auto;
-    right: 0.5rem;
   }
 }
 
@@ -1483,12 +1515,13 @@ figure {
   font-size: 1rem;
   outline: 2px solid transparent;
   outline-offset: -1px;
-  transition: outline-color 0.15s ease;
+  transition: outline-color 0.2s ease;
 }
 
 .contact-form .form-input:focus,
 .contact-form .form-textarea:focus {
-  outline-color: #589fda;
+  outline: 3.5px solid #589fda;
+  outline-offset: -2px;
 }
 
 .contact-form .form-input {
@@ -1496,12 +1529,21 @@ figure {
   text-align: center;
 }
 
+.contact-form .form-input:-webkit-autofill,
+.contact-form .form-input:-webkit-autofill:hover,
+.contact-form .form-input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #777777;
+  caret-color: #777777;
+  box-shadow: 0 0 0 1000px #ffffff inset;
+  transition: outline-color 0.2s ease, background-color 9999s ease-in-out 0s;
+}
+
 .contact-form .form-textarea {
-  height: clamp(7rem, 22vw, 10rem);
-  min-height: 7rem;
-  padding-top: clamp(2.9rem, calc(11vw - 0.6rem), 4.4rem);
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
   text-align: center;
-  resize: vertical;
+  resize: none;
+  overflow: hidden;
 }
 
 .contact-form .form-input::placeholder,

@@ -1,0 +1,14 @@
+<svg width="305" height="305" viewBox="0 0 305 305" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_4_badge)">
+<circle cx="152.4" cy="152.4" r="50.5" fill="white"/>
+</g>
+<circle opacity="0.4" cx="152.4" cy="153.257" r="41.5" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M152.6 132.5H160.6V157.8H167.2V165.2H160.6V171.9H152.6V165.2H136.2V158.3L152.6 132.5ZM152.6 145.2L144.6 157.8H152.6V145.2Z" fill="white"/>
+<defs>
+<filter id="filter0_f_4_badge" x="2.28882e-05" y="-9.91821e-05" width="304.8" height="304.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50.95" result="effect1_foregroundBlur_4_badge"/>
+</filter>
+</defs>
+</svg>
