@@ -54,3 +54,13 @@ siteNavigation.querySelectorAll("a").forEach((link) => {
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") setNavigationOpen(false);
 });
+
+let resizeTimer;
+
+window.addEventListener("resize", () => {
+  siteNavigation.classList.add("no-transition");
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => {
+    siteNavigation.classList.remove("no-transition");
+  }, 200);
+});
