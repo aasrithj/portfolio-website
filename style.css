@@ -1686,6 +1686,16 @@ figure {
   border-color: #ffffff;
 }
 
+.contact-form .send-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+}
+
 @media (max-width: 1100px) {
   .section-1-bio {
     flex-direction: column;

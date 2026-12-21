@@ -6,6 +6,40 @@ function createMailtoUrl(subject, body) {
   return `mailto:${portfolioEmail}?subject=${encodedSubject}&body=${encodedBody}`;
 }
 
+const contactEndpoint = "/api/contact";
+let sendButtonTimer;
+
+function setSendButton(button, text, isDisabled) {
+  button.textContent = text;
+  button.disabled = isDisabled;
+}
+
+async function sendContactMessage(form) {
+  const button = form.querySelector(".send-button");
+  const defaultText = "Send →";
+
+  clearTimeout(sendButtonTimer);
+  setSendButton(button, "Sending…", true);
+
+  try {
+    const response = await fetch(contactEndpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.fromEntries(new FormData(form))),
+    });
+
+    if (!response.ok) throw new Error("Request failed");
+
+    form.reset();
+    fitMessageBox();
+    setSendButton(button, "Sent ✓", false);
+  } catch {
+    setSendButton(button, "Try again", false);
+  }
+
+  sendButtonTimer = setTimeout(() => setSendButton(button, defaultText, false), 3000);
+}
+
 function handleMailFormSubmit(event) {
   event.preventDefault();
 
@@ -21,12 +55,7 @@ function handleMailFormSubmit(event) {
     return;
   }
 
-  const name = formData.get("name");
-  const email = formData.get("email");
-  const message = formData.get("message");
-  const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-
-  window.location.href = createMailtoUrl("Portfolio contact message", body);
+  sendContactMessage(form);
 }
 
 document.querySelectorAll("form[data-mail-form]").forEach((form) => {
