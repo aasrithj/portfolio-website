@@ -1705,6 +1705,26 @@ figure {
   left: -9999px;
 }
 
+.parent-form-container [hidden] {
+  display: none;
+}
+
+.parent-form-container.is-sent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-success {
+  margin: 0;
+  padding: 2rem 1.5rem;
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
 @media (max-width: 1100px) {
   .section-1-bio {
     flex-direction: column;

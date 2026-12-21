@@ -30,14 +30,22 @@ async function sendContactMessage(form) {
 
     if (!response.ok) throw new Error("Request failed");
 
-    form.reset();
-    fitMessageBox();
-    setSendButton(button, "Sent ✓", false);
+    showContactSuccess(form);
   } catch {
     setSendButton(button, "Try again", false);
+    sendButtonTimer = setTimeout(() => setSendButton(button, defaultText, false), 3000);
   }
+}
 
-  sendButtonTimer = setTimeout(() => setSendButton(button, defaultText, false), 3000);
+function showContactSuccess(form) {
+  const formBox = form.closest(".parent-form-container");
+  const successMessage = formBox.querySelector(".form-success");
+
+  formBox.style.minHeight = `${formBox.offsetHeight}px`;
+  form.reset();
+  form.hidden = true;
+  formBox.classList.add("is-sent");
+  successMessage.hidden = false;
 }
 
 function handleMailFormSubmit(event) {
