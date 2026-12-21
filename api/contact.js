@@ -25,6 +25,10 @@ export default async function handler(req, res) {
   }
 
   if (!process.env.RESEND_API_KEY || !process.env.CONTACT_TO_EMAIL) {
+    console.error("Missing environment variable:", {
+      RESEND_API_KEY: Boolean(process.env.RESEND_API_KEY),
+      CONTACT_TO_EMAIL: Boolean(process.env.CONTACT_TO_EMAIL),
+    });
     return res.status(500).json({ error: "The contact form is not set up yet." });
   }
 
@@ -44,6 +48,7 @@ export default async function handler(req, res) {
   });
 
   if (!response.ok) {
+    console.error("Resend rejected the email:", response.status, await response.text());
     return res.status(502).json({ error: "Your message could not be sent. Please try again." });
   }
 

@@ -1415,6 +1415,15 @@ figure {
   opacity: 1;
 }
 
+.newsletter-input-wrap input:-webkit-autofill,
+.newsletter-input-wrap input:-webkit-autofill:hover,
+.newsletter-input-wrap input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #ffffff;
+  caret-color: #ffffff;
+  box-shadow: 0 0 0 1000px #73B4EA inset;
+  transition: outline-color 0.2s ease, background-color 9999s ease-in-out 0s;
+}
+
 .newsletter-submit-wrap button {
   min-height: 3.9rem;
   padding: 0 1.4rem;
