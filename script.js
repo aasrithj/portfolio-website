@@ -38,10 +38,11 @@ async function sendContactMessage(form) {
 }
 
 function showContactSuccess(form) {
+  const formContainer = form.closest(".section-4-form-container");
   const formBox = form.closest(".parent-form-container");
   const successMessage = formBox.querySelector(".form-success");
 
-  formBox.style.minHeight = `${formBox.offsetHeight}px`;
+  formContainer.style.minHeight = `${formContainer.offsetHeight}px`;
   form.reset();
   form.hidden = true;
   formBox.classList.add("is-sent");
