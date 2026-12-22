@@ -1400,9 +1400,9 @@ figure {
 }
 
 .newsletter-content .newsletter-success {
-  max-width: 30rem;
+  max-width: 32rem;
   margin: 0;
-  padding: 2.5rem;
+  padding: 2.5rem 1.5rem;
   border-radius: 1rem;
   color: #ffffff;
   background-color: #73B4EA;
