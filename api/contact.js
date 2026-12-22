@@ -13,7 +13,7 @@ function buildEmailHtml({ name, email, message, sentAt }) {
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);
   const safeMessage = escapeHtml(message).replace(/\r?\n/g, "<br>");
-  const replyLink = escapeHtml(`mailto:${email}?subject=${encodeURIComponent("Re: your message on my portfolio")}`);
+  const replyLink = escapeHtml(`mailto:${email}`);
   const preview = escapeHtml(message.slice(0, 120));
   const font = "'Outfit', 'Segoe UI', Arial, sans-serif";
 
@@ -28,7 +28,7 @@ function buildEmailHtml({ name, email, message, sentAt }) {
           <tr>
             <td style="background-color:#73B4EA; padding:28px 32px;">
               <p style="margin:0 0 6px; color:#e6f1fb; font-size:13px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase;">Portfolio Contact Form</p>
-              <h1 style="margin:0; color:#ffffff; font-size:24px; font-weight:700; line-height:1.3;">New message from ${safeName}</h1>
+              <h1 style="margin:0; color:#ffffff; font-size:24px; font-weight:700; line-height:1.3;">New message from <span style="color:#1d4f7c;">${safeName}</span></h1>
             </td>
           </tr>
           <tr>
@@ -121,7 +121,7 @@ export default async function handler(req, res) {
       from: "Portfolio Contact <onboarding@resend.dev>",
       to: process.env.CONTACT_TO_EMAIL,
       reply_to: cleanEmail,
-      subject: `New portfolio message from ${cleanName.replace(/[\r\n]+/g, " ")}`,
+      subject: `New portfolio message from "${cleanName.replace(/[\r\n]+/g, " ")}"`,
       html: buildEmailHtml({ name: cleanName, email: cleanEmail, message: cleanMessage, sentAt }),
       text: `Name: ${cleanName}\nEmail: ${cleanEmail}\n\n${cleanMessage}\n\nSent ${sentAt}`,
     }),
