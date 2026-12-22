@@ -1,13 +1,7 @@
-const portfolioEmail = "aasrithj2012@gmail.com";
-
-function createMailtoUrl(subject, body) {
-  const encodedSubject = encodeURIComponent(subject);
-  const encodedBody = encodeURIComponent(body);
-  return `mailto:${portfolioEmail}?subject=${encodedSubject}&body=${encodedBody}`;
-}
-
 const contactEndpoint = "/api/contact";
+const newsletterEndpoint = "/api/newsletter";
 let sendButtonTimer;
+let subscribeButtonTimer;
 
 function setSendButton(button, text, isDisabled) {
   button.textContent = text;
@@ -49,18 +43,38 @@ function showContactSuccess(form) {
   successMessage.hidden = false;
 }
 
+async function sendNewsletterSignup(form) {
+  const button = form.querySelector('button[type="submit"]');
+  const defaultText = "Subscribe";
+
+  clearTimeout(subscribeButtonTimer);
+  setSendButton(button, "Subscribing…", true);
+
+  try {
+    const response = await fetch(newsletterEndpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.fromEntries(new FormData(form))),
+    });
+
+    if (!response.ok) throw new Error("Request failed");
+
+    form.reset();
+    setSendButton(button, "Subscribed ✓", false);
+  } catch {
+    setSendButton(button, "Try again", false);
+  }
+
+  subscribeButtonTimer = setTimeout(() => setSendButton(button, defaultText, false), 3000);
+}
+
 function handleMailFormSubmit(event) {
   event.preventDefault();
 
   const form = event.currentTarget;
-  const formData = new FormData(form);
 
   if (form.dataset.mailForm === "newsletter") {
-    const email = formData.get("email");
-    window.location.href = createMailtoUrl(
-      "Newsletter subscription request",
-      `Please add ${email} to the newsletter.`,
-    );
+    sendNewsletterSignup(form);
     return;
   }
 

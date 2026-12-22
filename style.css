@@ -11,6 +11,17 @@
   color: #ffffff;
 }
 
+.navbar ::selection,
+.section-2-tech-stack ::selection,
+.card-2-width-parent ::selection,
+.card-4-width-parent ::selection,
+.parent-form-container ::selection,
+.newsletter-input-wrap input::selection,
+.site-footer ::selection {
+  background-color: #1d4f7c;
+  color: #ffffff;
+}
+
 body {
   font-family: 'Outfit', sans-serif;
   background-color: #ffffff;
@@ -1446,6 +1457,11 @@ figure {
 
 .newsletter-submit-wrap button:active {
   transform: scale(1);
+}
+
+.newsletter-submit-wrap button:disabled {
+  opacity: 0.7;
+  cursor: wait;
 }
 
 @media (max-width: 900px) {
