@@ -59,13 +59,19 @@ async function sendNewsletterSignup(form) {
 
     if (!response.ok) throw new Error("Request failed");
 
-    form.reset();
-    setSendButton(button, "Subscribed ✓", false);
+    showNewsletterSuccess(form);
   } catch {
     setSendButton(button, "Try again", false);
+    subscribeButtonTimer = setTimeout(() => setSendButton(button, defaultText, false), 3000);
   }
+}
 
-  subscribeButtonTimer = setTimeout(() => setSendButton(button, defaultText, false), 3000);
+function showNewsletterSuccess(form) {
+  const successMessage = form.parentElement.querySelector(".newsletter-success");
+
+  form.reset();
+  form.hidden = true;
+  successMessage.hidden = false;
 }
 
 function handleMailFormSubmit(event) {

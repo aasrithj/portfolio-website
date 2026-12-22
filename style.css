@@ -17,6 +17,7 @@
 .card-4-width-parent ::selection,
 .parent-form-container ::selection,
 .newsletter-input-wrap input::selection,
+.newsletter-success::selection,
 .site-footer ::selection {
   background-color: #1d4f7c;
   color: #ffffff;
@@ -1354,6 +1355,7 @@ figure {
   bottom: 0;
   width: auto;
   height: calc(100% - 2.5rem);
+  max-height: 21.3rem;
 }
 
 .newsletter-icon {
@@ -1391,6 +1393,23 @@ figure {
   color: #73B4EA;
   font-size: 1.2rem;
   font-weight: 650;
+}
+
+.newsletter-content [hidden] {
+  display: none;
+}
+
+.newsletter-content .newsletter-success {
+  max-width: 30rem;
+  margin: 0;
+  padding: 2.5rem;
+  border-radius: 1rem;
+  color: #ffffff;
+  background-color: #73B4EA;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
 }
 
 .newsletter-form {
