@@ -284,6 +284,13 @@ figure {
   flex: auto;
 }
 
+.wave-image {
+  flex-shrink: 0;
+  width: max(2600px, 100vw);
+  height: calc(2600px * 225 / 1920);
+  margin: calc((2600px - 2600px * 225 / 1920) / 2) 0;
+}
+
 .section-1-bio {
   position: relative;
   display: flex;
@@ -558,7 +565,10 @@ figure {
   max-width: 71.00rem;
   margin: 0 auto;
   padding: 0 1.5rem;
-  margin-bottom: 10rem;
+}
+
+.card-5-width-parent {
+  margin-bottom: 13rem;
 }
 
 .section-3-first-text {
