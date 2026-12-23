@@ -15,6 +15,7 @@
 .section-2-tech-stack ::selection,
 .card-2-width-parent ::selection,
 .card-4-width-parent ::selection,
+.card-6-width-parent ::selection,
 .parent-form-container ::selection,
 .newsletter-input-wrap input::selection,
 .newsletter-success::selection,
@@ -347,7 +348,7 @@ figure {
   display: flex;
   flex-direction: row;
   gap: 0.8rem;
-  transform: translate(0, 1.3rem);
+  transform: translate(0, 0.8rem);
 }
 
 .github-contact-logo {
@@ -567,8 +568,8 @@ figure {
   padding: 0 1.5rem;
 }
 
-.card-5-width-parent {
-  margin-bottom: 13rem;
+.left-aboard-1-image {
+  object-position: top;
 }
 
 .section-3-first-text {
@@ -604,7 +605,7 @@ figure {
   z-index: 1;
 }
 
-.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5 {
+.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5, .visit-button-6 {
   display: block;
   text-decoration: none;
   color: #ffffff;
@@ -628,7 +629,7 @@ figure {
   transform: scale(1);
 }
 
-.view-button, .view-button-2, .view-button-3, .view-button-4, .view-button-5 {
+.view-button, .view-button-2, .view-button-3, .view-button-4, .view-button-5, .view-button-6 {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -656,7 +657,7 @@ figure {
   transform: scale(1);
 }
 
-.card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container {
+.card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 1.5rem;
@@ -666,7 +667,7 @@ figure {
   border-radius: 1.25rem;
 }
 
-.card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text {
+.card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text, .card-6-text {
   display: flex;
   align-items: center;
   padding: 1rem;
@@ -674,19 +675,19 @@ figure {
   border-radius: 1rem;
 }
 
-.healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text {
+.healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text, .nocturne-night-card-text {
   font-size: clamp(1rem, 3cqw, 1.6rem);
   line-height: 1.35;
   color: #d4d4d4;
 }
 
-.healthsync-text, .space-lifespan-text, .calmweb-ai-text, .real-ai-ze-text, .left-aboard-text {
+.healthsync-text, .space-lifespan-text, .calmweb-ai-text, .real-ai-ze-text, .left-aboard-text, .nocturne-night-text {
   position: relative;
   color: #73B4EA;
   z-index: 1;
 }
 
-.healthsync-heading, .space-lifespan-heading, .calmweb-ai-heading, .real-ai-ze-heading, .left-aboard-heading {
+.healthsync-heading, .space-lifespan-heading, .calmweb-ai-heading, .real-ai-ze-heading, .left-aboard-heading, .nocturne-night-heading {
   font-size: 2rem;
 }
 
@@ -708,7 +709,7 @@ figure {
   transform: rotate(9deg);
 }
 
-.healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image {
+.healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -717,7 +718,7 @@ figure {
   border-radius: 1rem;
 }
 
-.picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5 {
+.picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6 {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -728,7 +729,7 @@ figure {
   border-radius: 1rem;
 }
 
-.code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5 {
+.code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5, .code-info-6 {
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
@@ -741,7 +742,7 @@ figure {
   text-align: center;
 }
 
-.languages, .languages-2, .languages-3, .languages-4, .languages-5 {
+.languages, .languages-2, .languages-3, .languages-4, .languages-5, .languages-6 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   align-items: center;
@@ -752,7 +753,7 @@ figure {
 }
 
 .html, .css, .js, .html-2, .css-2, .js-2, .java-2, .html-3, .css-3, .js-3, .python-3,
-.html-4, .css-4, .js-4, .java-4, .swift-4, .html-5, .css-5, .js-5 {
+.html-4, .css-4, .js-4, .java-4, .swift-4, .html-5, .css-5, .js-5, .html-6, .css-6, .js-6, .gsap-6 {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -766,7 +767,8 @@ figure {
 .languages-2 .html-logo-image-2, .languages-2 .css-logo-image-2, .languages-2 .js-logo-image-2, .languages-2 .java-logo-image-2,
 .languages-3 .html-logo-image-3, .languages-3 .css-logo-image-3, .languages-3 .js-logo-image-3, .languages-3 .python-logo-image-3,
 .languages-4 .html-logo-image-4, .languages-4 .css-logo-image-4, .languages-4 .js-logo-image-4, .languages-4 .java-logo-image-4, .languages-4 .swift-logo-image-4,
-.languages-5 .html-logo-image-5, .languages-5 .css-logo-image-5, .languages-5 .js-logo-image-5 {
+.languages-5 .html-logo-image-5, .languages-5 .css-logo-image-5, .languages-5 .js-logo-image-5,
+.languages-6 .html-logo-image-6, .languages-6 .css-logo-image-6, .languages-6 .js-logo-image-6, .languages-6 .gsap-logo-image-6 {
   width: clamp(3.1rem, 8.3cqw, 4.5rem);
   height: auto;
 }
@@ -779,7 +781,8 @@ figure {
 .html-techstack-text-2, .css-techstack-text-2, .js-techstack-text-2, .java-techstack-text-2,
 .html-techstack-text-3, .css-techstack-text-3, .js-techstack-text-3, .python-techstack-text-3,
 .html-techstack-text-4, .css-techstack-text-4, .js-techstack-text-4, .java-techstack-text-4, .swift-techstack-text-4,
-.html-techstack-text-5, .css-techstack-text-5, .js-techstack-text-5 {
+.html-techstack-text-5, .css-techstack-text-5, .js-techstack-text-5,
+.html-techstack-text-6, .css-techstack-text-6, .js-techstack-text-6, .gsap-techstack-text-6 {
   text-align: center;
   font-size: clamp(0.95rem, 3.35cqw, 1.4rem);
   font-weight: 600;
@@ -797,39 +800,39 @@ figure {
 }
 
 @media (max-width: 752px) {
-  .circles-image-9, .circles-image-10, .circles-image-11, .circles-image-12, .circles-image-13, .circles-image-14, .circles-image-15, .circles-image-16, .circles-image-17, .circles-image-18 {
+  .circles-image-9, .circles-image-10, .circles-image-11, .circles-image-12, .circles-image-13, .circles-image-14, .circles-image-15, .circles-image-16, .circles-image-17, .circles-image-18, .circles-image-19, .circles-image-20 {
     display: none;
   }
 }
 
 @media (max-width: 930px) {
-  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container {
+  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container {
     grid-template-columns: 1fr;
     padding: 1.25rem;
     gap: 1.25rem;
   }
 
-  .languages, .languages-2, .languages-3, .languages-4, .languages-5 {
+  .languages, .languages-2, .languages-3, .languages-4, .languages-5, .languages-6 {
     padding: 1.25rem;
   }
 
-  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5 {
+  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6 {
     justify-self: stretch;
     width: 100%;
     padding: 1.25rem;
   }
 
-  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image {
+  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image {
     aspect-ratio: 607 / 344;
     object-fit: cover;
   }
 }
 
-.main-card-1-container, .main-card-2-container, .main-card-3-container, .main-card-4-container, .main-card-5-container {
+.main-card-1-container, .main-card-2-container, .main-card-3-container, .main-card-4-container, .main-card-5-container, .main-card-6-container {
   container-type: inline-size;
 }
 
-.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5 {
+.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5, .visit-button-6 {
   text-align: center;
 }
 
@@ -837,39 +840,40 @@ figure {
 .visit-site-button-2, .view-github-repo-button-2,
 .download-extension-button-3, .view-github-repo-button-3,
 .visit-site-button-4, .view-github-repo-button-4,
-.visit-site-button-5, .view-github-repo-button-5 {
+.visit-site-button-5, .view-github-repo-button-5,
+.visit-site-button-6, .view-github-repo-button-6 {
   flex: 1 1 auto;
 }
 
 @media (min-width: 931px) {
-  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container {
+  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container {
     grid-template-columns: 60.29cqw 1fr;
     gap: 2.21cqw;
     padding: 2.8cqw;
   }
 
-  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5 {
+  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6 {
     justify-self: stretch;
     width: 100%;
     padding: 2.21cqw;
   }
 
-  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image {
+  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image {
     height: auto;
     aspect-ratio: 607 / 344;
     object-fit: cover;
   }
 
-  .card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text {
+  .card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text, .card-6-text {
     padding: 2.21cqw 1.47cqw;
   }
 
-  .healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text {
+  .healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text, .nocturne-night-card-text {
     font-size: 2.39cqw;
     line-height: 1.64;
   }
 
-  .code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5 {
+  .code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5, .code-info-6 {
     flex-direction: column;
     flex-wrap: nowrap;
     align-items: stretch;
@@ -881,7 +885,8 @@ figure {
   .visit-site-button-2, .view-github-repo-button-2,
   .download-extension-button-3, .view-github-repo-button-3,
   .visit-site-button-4, .view-github-repo-button-4,
-  .visit-site-button-5, .view-github-repo-button-5 {
+  .visit-site-button-5, .view-github-repo-button-5,
+  .visit-site-button-6, .view-github-repo-button-6 {
     display: flex;
     flex: 1 1 0;
   }
@@ -890,7 +895,8 @@ figure {
   .visit-button-2, .view-button-2,
   .download-button-3, .view-button-3,
   .visit-button-4, .view-button-4,
-  .visit-button-5, .view-button-5 {
+  .visit-button-5, .view-button-5,
+  .visit-button-6, .view-button-6 {
     display: flex;
     flex: 1;
     align-items: center;
@@ -900,13 +906,13 @@ figure {
     border-width: 0.37cqw;
   }
 
-  .languages, .languages-2, .languages-3, .languages-4, .languages-5 {
+  .languages, .languages-2, .languages-3, .languages-4, .languages-5, .languages-6 {
     gap: 1.4cqw;
     padding: 1.3cqw;
   }
 
   .html, .css, .js, .html-2, .css-2, .js-2, .java-2, .html-3, .css-3, .js-3, .python-3,
-  .html-4, .css-4, .js-4, .java-4, .swift-4, .html-5, .css-5, .js-5 {
+  .html-4, .css-4, .js-4, .java-4, .swift-4, .html-5, .css-5, .js-5, .html-6, .css-6, .js-6, .gsap-6 {
     padding: 0.47cqw 0.6cqw 0.35cqw;
   }
 
@@ -914,7 +920,8 @@ figure {
   .languages-2 .html-logo-image-2, .languages-2 .css-logo-image-2, .languages-2 .js-logo-image-2, .languages-2 .java-logo-image-2,
   .languages-3 .html-logo-image-3, .languages-3 .css-logo-image-3, .languages-3 .js-logo-image-3, .languages-3 .python-logo-image-3,
   .languages-4 .html-logo-image-4, .languages-4 .css-logo-image-4, .languages-4 .js-logo-image-4, .languages-4 .java-logo-image-4, .languages-4 .swift-logo-image-4,
-  .languages-5 .html-logo-image-5, .languages-5 .css-logo-image-5, .languages-5 .js-logo-image-5 {
+  .languages-5 .html-logo-image-5, .languages-5 .css-logo-image-5, .languages-5 .js-logo-image-5,
+  .languages-6 .html-logo-image-6, .languages-6 .css-logo-image-6, .languages-6 .js-logo-image-6, .languages-6 .gsap-logo-image-6 {
     width: 5.3cqw;
   }
 
@@ -922,37 +929,38 @@ figure {
   .html-techstack-text-2, .css-techstack-text-2, .js-techstack-text-2, .java-techstack-text-2,
   .html-techstack-text-3, .css-techstack-text-3, .js-techstack-text-3, .python-techstack-text-3,
   .html-techstack-text-4, .css-techstack-text-4, .js-techstack-text-4, .java-techstack-text-4, .swift-techstack-text-4,
-  .html-techstack-text-5, .css-techstack-text-5, .js-techstack-text-5 {
+  .html-techstack-text-5, .css-techstack-text-5, .js-techstack-text-5,
+  .html-techstack-text-6, .css-techstack-text-6, .js-techstack-text-6, .gsap-techstack-text-6 {
     font-size: 1.65cqw;
   }
 
-  .card-2-container, .card-4-container {
+  .card-2-container, .card-4-container, .card-6-container {
     grid-template-columns: 1fr 60.29cqw;
   }
 
-  .card-2-text, .card-4-text {
+  .card-2-text, .card-4-text, .card-6-text {
     grid-column: 1;
     grid-row: 1;
   }
 
-  .picture-section-2, .picture-section-4 {
+  .picture-section-2, .picture-section-4, .picture-section-6 {
     grid-column: 2;
     grid-row: 1;
   }
 
-  .languages-2, .languages-4 {
+  .languages-2, .languages-4, .languages-6 {
     grid-column: 1;
     grid-row: 2;
   }
 
-  .code-info-2, .code-info-4 {
+  .code-info-2, .code-info-4, .code-info-6 {
     grid-column: 2;
     grid-row: 2;
   }
 
 }
 
-.card-2-width-parent, .card-4-width-parent {
+.card-2-width-parent, .card-4-width-parent, .card-6-width-parent {
   width: 100%;
   margin-bottom: 5rem;
   padding-top: 4rem;
@@ -963,11 +971,11 @@ figure {
   display: flow-root;
 }
 
-.card-4-width-parent {
+.card-4-width-parent, .card-6-width-parent {
   margin-top: 3rem;
 }
 
-.card-2-parent, .card-4-parent {
+.card-2-parent, .card-4-parent, .card-6-parent {
   position: relative;
   max-width: 71.00rem;
   margin: 0 auto;
@@ -978,16 +986,16 @@ figure {
   position: relative;
 }
 
-.card-2-parent > .circle-elements, .card-3-parent > .circle-elements, .card-4-parent > .circle-elements, .card-5-parent > .circle-elements {
+.card-2-parent > .circle-elements, .card-3-parent > .circle-elements, .card-4-parent > .circle-elements, .card-5-parent > .circle-elements, .card-6-parent > .circle-elements {
   height: 3.625rem;
 }
 
-.number-2, .space-lifespan-text, .number-4, .real-ai-ze-text {
+.number-2, .space-lifespan-text, .number-4, .real-ai-ze-text, .number-6, .nocturne-night-text {
   display: flex;
   justify-content: flex-end;
 }
 
-.number-2-image, .number-4-image {
+.number-2-image, .number-4-image, .number-6-image {
   position: relative;
   display: block;
   height: auto;
@@ -995,51 +1003,61 @@ figure {
   z-index: 1;
 }
 
-.space-lifespan-text, .real-ai-ze-text {
+.space-lifespan-text, .real-ai-ze-text, .nocturne-night-text {
   color: #ffffff;
   text-align: right;
 }
 
-.card-2-container, .card-4-container {
+.card-2-container, .card-4-container, .card-6-container {
   background-color: #ffffff;
 }
 
 .card-2-text, .picture-section-2, .code-info-2, .languages-2,
-.card-4-text, .picture-section-4, .code-info-4, .languages-4 {
+.card-4-text, .picture-section-4, .code-info-4, .languages-4,
+.card-6-text, .picture-section-6, .code-info-6, .languages-6 {
   background-color: #73B4EA;
 }
 
-.space-lifespan-card-text, .real-ai-ze-card-text {
+.space-lifespan-card-text, .real-ai-ze-card-text, .nocturne-night-card-text {
   color: #e6e6e6;
 }
 
-.visit-button-2, .visit-button-4 {
+.nocturne-night-1-image {
+  aspect-ratio: 3442 / 2295;
+}
+
+.languages-6 .gsap-logo-image-6 {
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.visit-button-2, .visit-button-4, .visit-button-6 {
   color: #73B4EA;
   background-color: #ffffff;
 }
 
-.visit-button-2:hover, .visit-button-4:hover {
+.visit-button-2:hover, .visit-button-4:hover, .visit-button-6:hover {
   transform: scale(1.02);
   background-color: #e9e9e9;
 }
 
-.visit-button-2:active, .visit-button-4:active {
+.visit-button-2:active, .visit-button-4:active, .visit-button-6:active {
   transform: scale(1);
 }
 
-.view-button-2, .view-button-4 {
+.view-button-2, .view-button-4, .view-button-6 {
   color: #ffffff;
   background-color: #73B4EA;
   border-color: #ffffff;
 }
 
-.view-button-2:hover, .view-button-4:hover {
+.view-button-2:hover, .view-button-4:hover, .view-button-6:hover {
   transform: scale(1.02);
   background-color: #ffffff;
   color: #73B4EA;
 }
 
-.view-button-2:active, .view-button-4:active {
+.view-button-2:active, .view-button-4:active, .view-button-6:active {
   transform: scale(1);
 }
 
@@ -1053,7 +1071,7 @@ figure {
   }
 }
 
-.circles-image-11, .circles-image-15 {
+.circles-image-11, .circles-image-15, .circles-image-19 {
   position: absolute;
   top: 2.5rem;
   left: max(-5%, calc((100% - 100vw) / 2 + 3rem));
@@ -1062,7 +1080,7 @@ figure {
   transform: rotate(-9deg);
 }
 
-.circles-image-12, .circles-image-16 {
+.circles-image-12, .circles-image-16, .circles-image-20 {
   position: absolute;
   bottom: 4.5rem;
   right: 4%;
@@ -1080,7 +1098,7 @@ figure {
 }
 
 .card-5-parent {
-  margin-bottom: 5rem;
+  margin-bottom: 10rem;
 }
 
 .circles-image-13, .circles-image-17 {
@@ -1345,6 +1363,7 @@ figure {
 }
 
 .newsletter-section {
+  margin-top: -1px;
   padding: 2rem 1.5rem;
   background-color: #73B4EA;
 }
@@ -1516,6 +1535,7 @@ figure {
 }
 
 .site-footer {
+  margin-top: -1px;
   padding: 1rem 1.5rem 2rem;
   color: #ffffff;
   background-color: #73B4EA;
