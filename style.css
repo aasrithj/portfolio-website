@@ -1593,11 +1593,12 @@ figure {
   background-color: #ffdc35;
   font-weight: 700;
   white-space: nowrap;
-  transition: transform 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .site-footer .footer-coffee:hover {
   transform: scale(1.02);
+  background-color: #f0cc03;
 }
 
 .site-footer .footer-coffee:active {
