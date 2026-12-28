@@ -1103,7 +1103,7 @@ figure {
 
 .card-6-width-parent {
   margin-bottom: 0;
-  background: linear-gradient(180deg, #73B4EA calc(100% - 20rem), #040306);
+  background: linear-gradient(180deg, #73B4EA calc(100% - 20rem), #70AFE4 calc(100% - 18rem), #67A2D2 calc(100% - 16rem), #5B8EB9 calc(100% - 14rem), #4C769A calc(100% - 12rem), #3C5C78 calc(100% - 10rem), #2B4156 calc(100% - 8rem), #1C2937 calc(100% - 6rem), #10151E calc(100% - 4rem), #07080C calc(100% - 2rem), #040306);
 }
 
 .card-6-parent {
@@ -1112,11 +1112,12 @@ figure {
 
 .card-7-width-parent {
   margin-top: -1px;
-  background: linear-gradient(180deg, #040306, #47356B);
+  margin-bottom: 3rem;
+  background: linear-gradient(180deg, #040306, #47356B calc(100% - 20rem), #4C3B6F calc(100% - 18rem), #5A4A7A calc(100% - 16rem), #6F618B calc(100% - 14rem), #887C9F calc(100% - 12rem), #A39AB5 calc(100% - 10rem), #BEB8CB calc(100% - 8rem), #D7D3DF calc(100% - 6rem), #ECEAF0 calc(100% - 4rem), #FAF9FB calc(100% - 2rem), #ffffff);
 }
 
 .card-7-parent {
-  padding-bottom: 8rem;
+  padding-bottom: 20rem;
 }
 
 .number-7-image {
@@ -1428,7 +1429,7 @@ figure {
 
 .section-4-contact {
   position: relative;
-  margin-top: -3rem;
+  margin-top: -9rem;
 }
 
 .section-4-top-text, .section-4-form-container {
