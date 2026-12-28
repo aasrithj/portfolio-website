@@ -998,7 +998,7 @@ figure {
   height: 3.625rem;
 }
 
-.number-2, .space-lifespan-text, .number-4, .real-ai-ze-text, .number-6, .nocturne-night-text, .number-7, .qr-portfolio-wallet-text {
+.number-2, .space-lifespan-text, .number-4, .real-ai-ze-text, .number-6, .nocturne-night-text {
   display: flex;
   justify-content: flex-end;
 }
@@ -1011,7 +1011,7 @@ figure {
   z-index: 1;
 }
 
-.space-lifespan-text, .real-ai-ze-text, .nocturne-night-text, .qr-portfolio-wallet-text {
+.space-lifespan-text, .real-ai-ze-text, .nocturne-night-text {
   color: #ffffff;
   text-align: right;
 }
@@ -1124,8 +1124,13 @@ figure {
   display: block;
   width: 10rem;
   height: auto;
-  margin: -2rem -3.5rem -2.3rem 0;
+  margin: -2rem 0 -2.3rem -3.5rem;
   z-index: 1;
+}
+
+.number-7, .qr-portfolio-wallet-text {
+  display: flex;
+  justify-content: flex-start;
 }
 
 .qr-portfolio-wallet-text {
@@ -1139,7 +1144,7 @@ figure {
 
 .card-7-container {
   padding: 0 0 1.25rem;
-  background: linear-gradient(#B996FF, #B996FF) left bottom / 100% calc(100% - 51.1cqw) no-repeat;
+  background: linear-gradient(#B996FF, #B996FF) 0 51.1cqw / 100% 100% no-repeat;
   border-radius: 1.79cqw 1.79cqw 1rem 1rem;
 }
 
@@ -1315,7 +1320,7 @@ figure {
     column-gap: 2.34cqw;
     row-gap: 2.65cqw;
     padding: 0 2.34cqw 2.34cqw 0;
-    background: linear-gradient(#B996FF, #B996FF) right top / calc(100% - 74.5cqw) 100% no-repeat, linear-gradient(#B996FF, #B996FF) left bottom / 100% calc(100% - 38.8cqw) no-repeat;
+    background: linear-gradient(#B996FF, #B996FF) 74.5cqw 0 / 100% 100% no-repeat, linear-gradient(#B996FF, #B996FF) 0 38.8cqw / 100% 100% no-repeat;
     border-radius: 1.36cqw;
   }
 
