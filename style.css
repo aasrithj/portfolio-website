@@ -24,6 +24,11 @@
   color: #ffffff;
 }
 
+.card-7-width-parent ::selection {
+  background-color: #5D448C;
+  color: #ffffff;
+}
+
 body {
   font-family: 'Outfit', sans-serif;
   background-color: #ffffff;
@@ -605,7 +610,7 @@ figure {
   z-index: 1;
 }
 
-.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5, .visit-button-6 {
+.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5, .visit-button-6, .visit-button-7 {
   display: block;
   text-decoration: none;
   color: #ffffff;
@@ -629,7 +634,7 @@ figure {
   transform: scale(1);
 }
 
-.view-button, .view-button-2, .view-button-3, .view-button-4, .view-button-5, .view-button-6 {
+.view-button, .view-button-2, .view-button-3, .view-button-4, .view-button-5, .view-button-6, .view-button-7 {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -657,7 +662,7 @@ figure {
   transform: scale(1);
 }
 
-.card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container {
+.card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container, .card-7-container {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 1.5rem;
@@ -667,7 +672,7 @@ figure {
   border-radius: 1.25rem;
 }
 
-.card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text, .card-6-text {
+.card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text, .card-6-text, .card-7-text {
   display: flex;
   align-items: center;
   padding: 1rem;
@@ -675,19 +680,19 @@ figure {
   border-radius: 1rem;
 }
 
-.healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text, .nocturne-night-card-text {
+.healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text, .nocturne-night-card-text, .qr-portfolio-wallet-card-text {
   font-size: clamp(1rem, 3cqw, 1.6rem);
   line-height: 1.35;
   color: #d4d4d4;
 }
 
-.healthsync-text, .space-lifespan-text, .calmweb-ai-text, .real-ai-ze-text, .left-aboard-text, .nocturne-night-text {
+.healthsync-text, .space-lifespan-text, .calmweb-ai-text, .real-ai-ze-text, .left-aboard-text, .nocturne-night-text, .qr-portfolio-wallet-text {
   position: relative;
   color: #73B4EA;
   z-index: 1;
 }
 
-.healthsync-heading, .space-lifespan-heading, .calmweb-ai-heading, .real-ai-ze-heading, .left-aboard-heading, .nocturne-night-heading {
+.healthsync-heading, .space-lifespan-heading, .calmweb-ai-heading, .real-ai-ze-heading, .left-aboard-heading, .nocturne-night-heading, .qr-portfolio-wallet-heading {
   font-size: 2rem;
 }
 
@@ -709,7 +714,7 @@ figure {
   transform: rotate(9deg);
 }
 
-.healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image {
+.healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image, .qr-portfolio-wallet-1-image {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -718,7 +723,7 @@ figure {
   border-radius: 1rem;
 }
 
-.picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6 {
+.picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6, .picture-section-7 {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -729,7 +734,7 @@ figure {
   border-radius: 1rem;
 }
 
-.code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5, .code-info-6 {
+.code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5, .code-info-6, .code-info-7 {
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
@@ -806,7 +811,7 @@ figure {
 }
 
 @media (max-width: 930px) {
-  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container {
+  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container, .card-7-container {
     grid-template-columns: 1fr;
     padding: 1.25rem;
     gap: 1.25rem;
@@ -816,23 +821,23 @@ figure {
     padding: 1.25rem;
   }
 
-  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6 {
+  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6, .picture-section-7 {
     justify-self: stretch;
     width: 100%;
     padding: 1.25rem;
   }
 
-  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image {
+  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image, .qr-portfolio-wallet-1-image {
     aspect-ratio: 607 / 344;
     object-fit: cover;
   }
 }
 
-.main-card-1-container, .main-card-2-container, .main-card-3-container, .main-card-4-container, .main-card-5-container, .main-card-6-container {
+.main-card-1-container, .main-card-2-container, .main-card-3-container, .main-card-4-container, .main-card-5-container, .main-card-6-container, .main-card-7-container {
   container-type: inline-size;
 }
 
-.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5, .visit-button-6 {
+.visit-button, .visit-button-2, .download-button-3, .visit-button-4, .visit-button-5, .visit-button-6, .visit-button-7 {
   text-align: center;
 }
 
@@ -841,39 +846,40 @@ figure {
 .download-extension-button-3, .view-github-repo-button-3,
 .visit-site-button-4, .view-github-repo-button-4,
 .visit-site-button-5, .view-github-repo-button-5,
-.visit-site-button-6, .view-github-repo-button-6 {
+.visit-site-button-6, .view-github-repo-button-6,
+.visit-site-button-7, .view-github-repo-button-7 {
   flex: 1 1 auto;
 }
 
 @media (min-width: 931px) {
-  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container {
+  .card-1-container, .card-2-container, .card-3-container, .card-4-container, .card-5-container, .card-6-container, .card-7-container {
     grid-template-columns: 60.29cqw 1fr;
     gap: 2.21cqw;
     padding: 2.8cqw;
   }
 
-  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6 {
+  .picture-section, .picture-section-2, .picture-section-3, .picture-section-4, .picture-section-5, .picture-section-6, .picture-section-7 {
     justify-self: stretch;
     width: 100%;
     padding: 2.21cqw;
   }
 
-  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image {
+  .healthsync-1-image, .space-lifespan-1-image, .calmweb-ai-1-image, .real-ai-ze-1-image, .left-aboard-1-image, .nocturne-night-1-image, .qr-portfolio-wallet-1-image {
     height: auto;
     aspect-ratio: 607 / 344;
     object-fit: cover;
   }
 
-  .card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text, .card-6-text {
+  .card-1-text, .card-2-text, .card-3-text, .card-4-text, .card-5-text, .card-6-text, .card-7-text {
     padding: 2.21cqw 1.47cqw;
   }
 
-  .healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text, .nocturne-night-card-text {
+  .healthsync-card-text, .space-lifespan-card-text, .calmweb-ai-card-text, .real-ai-ze-card-text, .left-aboard-card-text, .nocturne-night-card-text, .qr-portfolio-wallet-card-text {
     font-size: 2.39cqw;
     line-height: 1.64;
   }
 
-  .code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5, .code-info-6 {
+  .code-info, .code-info-2, .code-info-3, .code-info-4, .code-info-5, .code-info-6, .code-info-7 {
     flex-direction: column;
     flex-wrap: nowrap;
     align-items: stretch;
@@ -886,7 +892,8 @@ figure {
   .download-extension-button-3, .view-github-repo-button-3,
   .visit-site-button-4, .view-github-repo-button-4,
   .visit-site-button-5, .view-github-repo-button-5,
-  .visit-site-button-6, .view-github-repo-button-6 {
+  .visit-site-button-6, .view-github-repo-button-6,
+  .visit-site-button-7, .view-github-repo-button-7 {
     display: flex;
     flex: 1 1 0;
   }
@@ -896,7 +903,8 @@ figure {
   .download-button-3, .view-button-3,
   .visit-button-4, .view-button-4,
   .visit-button-5, .view-button-5,
-  .visit-button-6, .view-button-6 {
+  .visit-button-6, .view-button-6,
+  .visit-button-7, .view-button-7 {
     display: flex;
     flex: 1;
     align-items: center;
@@ -960,7 +968,7 @@ figure {
 
 }
 
-.card-2-width-parent, .card-4-width-parent, .card-6-width-parent {
+.card-2-width-parent, .card-4-width-parent, .card-6-width-parent, .card-7-width-parent {
   width: 100%;
   margin-bottom: 5rem;
   padding-top: 4rem;
@@ -975,7 +983,7 @@ figure {
   margin-top: 3rem;
 }
 
-.card-2-parent, .card-4-parent, .card-6-parent {
+.card-2-parent, .card-4-parent, .card-6-parent, .card-7-parent {
   position: relative;
   max-width: 71.00rem;
   margin: 0 auto;
@@ -990,7 +998,7 @@ figure {
   height: 3.625rem;
 }
 
-.number-2, .space-lifespan-text, .number-4, .real-ai-ze-text, .number-6, .nocturne-night-text {
+.number-2, .space-lifespan-text, .number-4, .real-ai-ze-text, .number-6, .nocturne-night-text, .number-7, .qr-portfolio-wallet-text {
   display: flex;
   justify-content: flex-end;
 }
@@ -1003,7 +1011,7 @@ figure {
   z-index: 1;
 }
 
-.space-lifespan-text, .real-ai-ze-text, .nocturne-night-text {
+.space-lifespan-text, .real-ai-ze-text, .nocturne-night-text, .qr-portfolio-wallet-text {
   color: #ffffff;
   text-align: right;
 }
@@ -1087,6 +1095,274 @@ figure {
   width: 5.5rem;
   height: auto;
   transform: rotate(9deg);
+}
+
+.circles-image-20 {
+  bottom: 10.5rem;
+}
+
+.card-6-width-parent {
+  margin-bottom: 0;
+  background: linear-gradient(180deg, #73B4EA calc(100% - 20rem), #040306);
+}
+
+.card-6-parent {
+  padding-bottom: 20rem;
+}
+
+.card-7-width-parent {
+  margin-top: -1px;
+  background: linear-gradient(180deg, #040306, #47356B);
+}
+
+.card-7-parent {
+  padding-bottom: 8rem;
+}
+
+.number-7-image {
+  position: relative;
+  display: block;
+  width: 10rem;
+  height: auto;
+  margin: -2rem -3.5rem -2.3rem 0;
+  z-index: 1;
+}
+
+.qr-portfolio-wallet-text {
+  color: #F0EAF6;
+}
+
+.qr-portfolio-wallet-heading {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-7-container {
+  padding: 0 0 1.25rem;
+  background: linear-gradient(#B996FF, #B996FF) left bottom / 100% calc(100% - 51.1cqw) no-repeat;
+  border-radius: 1.79cqw 1.79cqw 1rem 1rem;
+}
+
+.picture-section-7 {
+  padding: 0;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.qr-portfolio-wallet-1-image {
+  aspect-ratio: 3464 / 1834;
+  border-radius: 0;
+}
+
+.card-7-text {
+  margin: 0 1.25rem;
+  padding: 1rem 1.25rem;
+  background-color: #F0EAF6;
+  border-radius: 1rem;
+}
+
+.qr-portfolio-wallet-card-text {
+  color: #333136;
+  font-weight: 700;
+}
+
+.code-info-7 {
+  gap: 1rem;
+  margin: 0 1.25rem;
+  padding: 0;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.visit-button-7, .view-button-7 {
+  font-weight: 700;
+  border-width: 4px;
+  border-radius: 1rem;
+}
+
+.visit-button-7 {
+  color: #F0EAF6;
+  background-color: #040306;
+  border-color: #040306;
+}
+
+.visit-button-7:hover {
+  transform: scale(1.02);
+  background-color: #16121F;
+  border-color: #16121F;
+}
+
+.view-button-7 {
+  color: #16121F;
+  background-color: #F0EAF6;
+  border-color: #16121F;
+}
+
+.view-button-7:hover {
+  transform: scale(1.02);
+  background-color: #16121F;
+  color: #F0EAF6;
+}
+
+.visit-button-7:active, .view-button-7:active {
+  transform: scale(1);
+}
+
+.languages-7 {
+  position: relative;
+  margin: 0 1.25rem;
+  aspect-ratio: 230 / 63;
+  background: linear-gradient(90deg, #1A1525, #55427D);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.mini-character-7, .tailwind-7, .react-7, .qr-7, .nextjs-7, .typescript-7 {
+  position: absolute;
+  display: flex;
+}
+
+.mini-character-image-7, .tailwind-logo-image-7, .react-logo-image-7, .qr-image-7, .nextjs-logo-image-7, .typescript-logo-image-7 {
+  width: 100%;
+  height: auto;
+}
+
+.mini-character-7 {
+  left: 12.9%;
+  bottom: -1%;
+  width: 22%;
+}
+
+.tailwind-7 {
+  left: 41.8%;
+  top: 10.2%;
+  width: 9.4%;
+}
+
+.react-7 {
+  left: 44.7%;
+  top: 65.1%;
+  width: 8.7%;
+}
+
+.qr-7 {
+  left: 53.1%;
+  top: 16.4%;
+  width: 18.6%;
+}
+
+.nextjs-7 {
+  left: 72.3%;
+  top: 7.1%;
+  width: 6.6%;
+}
+
+.typescript-7 {
+  left: 75.1%;
+  top: 68%;
+  width: 5.3%;
+}
+
+.tailwind-7, .react-7, .qr-7, .nextjs-7, .typescript-7 {
+  animation: float-7 2s ease-in-out infinite alternate, sway-7 3s ease-in-out infinite alternate;
+}
+
+.react-7 {
+  animation-delay: -1s;
+}
+
+.qr-7 {
+  animation-delay: -2s;
+}
+
+.nextjs-7 {
+  animation-delay: -3s;
+}
+
+.typescript-7 {
+  animation-delay: -1.5s;
+}
+
+@keyframes float-7 {
+  from {
+    translate: 0 0;
+  }
+
+  to {
+    translate: 0 -6%;
+  }
+}
+
+@keyframes sway-7 {
+  from {
+    rotate: -8deg;
+  }
+
+  to {
+    rotate: 8deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tailwind-7, .react-7, .qr-7, .nextjs-7, .typescript-7 {
+    animation: none;
+  }
+}
+
+@media (min-width: 931px) {
+  .card-7-container {
+    grid-template-columns: 76cqw 1fr;
+    column-gap: 2.34cqw;
+    row-gap: 2.65cqw;
+    padding: 0 2.34cqw 2.34cqw 0;
+    background: linear-gradient(#B996FF, #B996FF) right top / calc(100% - 74.5cqw) 100% no-repeat, linear-gradient(#B996FF, #B996FF) left bottom / 100% calc(100% - 38.8cqw) no-repeat;
+    border-radius: 1.36cqw;
+  }
+
+  .picture-section-7 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .card-7-text {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 1.38cqw 0 0;
+    padding: 0 1.9cqw;
+    border-radius: 1.5cqw;
+  }
+
+  .qr-portfolio-wallet-card-text {
+    font-size: 1.97cqw;
+    line-height: 1.33;
+  }
+
+  .code-info-7 {
+    grid-column: 1;
+    grid-row: 2;
+    flex-direction: row;
+    gap: 2.87cqw;
+    margin: 0;
+    padding: 0 5.62cqw 0 5.52cqw;
+  }
+
+  .visit-site-button-7 {
+    flex: 0 0 23.67cqw;
+  }
+
+  .visit-button-7, .view-button-7 {
+    padding: 0;
+    font-size: 2cqw;
+    border-width: 0.42cqw;
+    border-radius: 1.6cqw;
+  }
+
+  .languages-7 {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0 0 0 -5.09cqw;
+    border-radius: 1.3cqw;
+  }
 }
 
 .heading-2 {
