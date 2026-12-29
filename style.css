@@ -1878,12 +1878,23 @@ figure {
   transition: all 0.3s ease;
 }
 
-.site-footer .footer-coffee:hover {
+.site-footer .footer-tea {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 4.1rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: #ffdc35;
+  transition: all 0.3s ease;
+}
+
+.site-footer .footer-coffee:hover, .site-footer .footer-tea:hover {
   transform: scale(1.02);
   background-color: #f0cc03;
 }
 
-.site-footer .footer-coffee:active {
+.site-footer .footer-coffee:active, .site-footer .footer-tea:active {
   transform: scale(0.99);
 }
 
