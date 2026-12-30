@@ -84,6 +84,24 @@ export default async function handler(req, res) {
     return res.status(500).json({ error: "The newsletter form is not set up yet." });
   }
 
+  if (process.env.RESEND_SEGMENT_ID) {
+    const contactResponse = await fetch("https://api.resend.com/contacts", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        email: cleanEmail,
+        segments: [{ id: process.env.RESEND_SEGMENT_ID }],
+      }),
+    });
+
+    if (!contactResponse.ok) {
+      console.error("Resend could not save the contact:", contactResponse.status, await contactResponse.text());
+    }
+  }
+
   const sentAt = new Date().toLocaleString("en-US", {
     timeZone: "America/New_York",
     dateStyle: "medium",
