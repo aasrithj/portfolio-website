@@ -72,6 +72,11 @@ export function buildWelcomeHtml(unsubscribeUrl) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Welcome to my newsletter!</title>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .email-button { transition: background-color 0.3s ease, transform 0.3s ease; }
+    .email-button:hover { background-color: #f0cc03 !important; transform: scale(1.02); }
+    .email-button:active { transform: scale(0.99); }
+  </style>
 </head>
 <body style="margin:0; padding:0; background-color:#eef5fc; font-family: 'Outfit';">
   <span style="display:none; max-height:0; overflow:hidden; opacity:0;">Thanks for signing up! Here's what to expect.</span>
@@ -116,7 +121,7 @@ export function buildWelcomeHtml(unsubscribeUrl) {
               <p style="${paragraph}">Until the first one lands in your inbox, you can take a look at what I&rsquo;ve been building:</p>
               <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 28px;">
                 <tr>
-                  <td style="background-color:#ffdc35; border-radius:10px;">
+                  <td class="email-button" style="background-color:#ffdc35; border-radius:10px;">
                     <a href="${SITE_URL}/#projects" style="display:inline-block; padding:14px 24px; color:#262626; font-size:17px; font-weight:700; text-decoration:none;">See my projects</a>
                   </td>
                 </tr>
